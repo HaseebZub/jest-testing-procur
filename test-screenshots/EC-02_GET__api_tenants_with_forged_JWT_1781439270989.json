@@ -1,0 +1,11 @@
+{
+  "testId": "EC-02",
+  "route": "GET /api/tenants with forged JWT",
+  "method": "GET",
+  "statusCode": 401,
+  "responseBody": {
+    "error": "Invalid token",
+    "code": "INVALID_TOKEN"
+  },
+  "timestamp": 1781439270989
+}

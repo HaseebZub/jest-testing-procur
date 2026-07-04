@@ -1,0 +1,11 @@
+{
+  "testId": "TC-N04",
+  "route": "DELETE /api/notifications/1",
+  "method": "DELETE",
+  "statusCode": 401,
+  "responseBody": {
+    "error": "Authentication failed",
+    "code": "AUTH_FAILED"
+  },
+  "timestamp": 1781456602046
+}

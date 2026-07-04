@@ -1,0 +1,11 @@
+{
+  "testId": "TC-C08",
+  "route": "POST /api/contracts/1/terminate",
+  "method": "POST",
+  "statusCode": 401,
+  "responseBody": {
+    "error": "Authentication failed",
+    "code": "AUTH_FAILED"
+  },
+  "timestamp": 1781456600662
+}

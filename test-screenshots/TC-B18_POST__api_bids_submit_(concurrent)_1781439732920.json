@@ -1,0 +1,10 @@
+{
+  "testId": "TC-B18",
+  "route": "POST /api/bids/submit (concurrent)",
+  "method": "POST",
+  "statusCode": 400,
+  "responseBody": {
+    "error": "Upload error: Unexpected field"
+  },
+  "timestamp": 1781439732920
+}

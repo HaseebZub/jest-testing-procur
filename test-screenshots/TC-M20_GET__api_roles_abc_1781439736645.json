@@ -1,0 +1,11 @@
+{
+  "testId": "TC-M20",
+  "route": "GET /api/roles/abc",
+  "method": "GET",
+  "statusCode": 401,
+  "responseBody": {
+    "error": "No authentication token provided",
+    "code": "NO_TOKEN"
+  },
+  "timestamp": 1781439736645
+}

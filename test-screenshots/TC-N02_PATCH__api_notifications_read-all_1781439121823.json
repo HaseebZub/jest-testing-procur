@@ -1,0 +1,11 @@
+{
+  "testId": "TC-N02",
+  "route": "PATCH /api/notifications/read-all",
+  "method": "PATCH",
+  "statusCode": 401,
+  "responseBody": {
+    "error": "No authentication token provided",
+    "code": "NO_TOKEN"
+  },
+  "timestamp": 1781439121823
+}

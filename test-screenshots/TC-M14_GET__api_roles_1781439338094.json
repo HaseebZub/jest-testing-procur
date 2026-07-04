@@ -1,0 +1,11 @@
+{
+  "testId": "TC-M14",
+  "route": "GET /api/roles",
+  "method": "GET",
+  "statusCode": 401,
+  "responseBody": {
+    "error": "No authentication token provided",
+    "code": "NO_TOKEN"
+  },
+  "timestamp": 1781439338094
+}

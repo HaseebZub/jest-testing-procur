@@ -1,0 +1,11 @@
+{
+  "testId": "TC-N05",
+  "route": "DELETE /api/notifications",
+  "method": "DELETE",
+  "statusCode": 401,
+  "responseBody": {
+    "error": "No authentication token provided",
+    "code": "NO_TOKEN"
+  },
+  "timestamp": 1781439340214
+}

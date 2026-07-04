@@ -1,0 +1,15 @@
+{
+  "testId": "TC-B11",
+  "route": "POST /api/bids/submit",
+  "method": "POST",
+  "statusCode": 403,
+  "responseBody": {
+    "error": "Access denied. Insufficient permissions.",
+    "code": "INSUFFICIENT_PERMISSIONS",
+    "requiredRoles": [
+      "vendor"
+    ],
+    "userRole": "procurement_officer"
+  },
+  "timestamp": 1781439732562
+}

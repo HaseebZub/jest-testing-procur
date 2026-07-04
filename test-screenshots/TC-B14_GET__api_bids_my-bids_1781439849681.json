@@ -1,0 +1,11 @@
+{
+  "testId": "TC-B14",
+  "route": "GET /api/bids/my-bids",
+  "method": "GET",
+  "statusCode": 401,
+  "responseBody": {
+    "error": "Authentication failed",
+    "code": "AUTH_FAILED"
+  },
+  "timestamp": 1781439849681
+}

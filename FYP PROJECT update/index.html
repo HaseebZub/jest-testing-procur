@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en" class="dark-theme">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- SEO Meta Tags -->
+    <title>ProcureSense AI - Intelligent Procurement Platform</title>
+    <meta name="description" content="Transform your procurement with AI-powered vendor risk assessment, cost optimization, and automated workflows. Smarter decisions, better results." />
+    <meta name="keywords" content="procurement, AI, vendor management, risk assessment, cost optimization, procurement automation" />
+    <meta name="author" content="ProcureSense AI" />
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="ProcureSense AI - Intelligent Procurement Platform" />
+    <meta property="og:description" content="AI-powered procurement platform for smarter vendor management and cost optimization" />
+    <meta property="og:site_name" content="ProcureSense AI" />
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="ProcureSense AI" />
+    <meta name="twitter:description" content="Transform your procurement with AI" />
+    
+    <!-- Performance Hints -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
+    
+    <script>
+      // Initialize theme before page renders to prevent flash
+      (function() {
+        const savedTheme = localStorage.getItem('theme') || 'dark';
+        document.documentElement.classList.remove('dark-theme', 'light-theme');
+        document.documentElement.classList.add(savedTheme + '-theme');
+        document.body?.classList.remove('dark-theme', 'light-theme');
+        document.body?.classList.add(savedTheme + '-theme');
+      })();
+    </script>
+    
+    <style>
+      /* Base styles - theme-aware */
+      html, body {
+        margin: 0;
+        padding: 0;
+        transition: background-color 0.3s ease, color 0.3s ease;
+      }
+      
+      /* Dark theme defaults (before CSS loads) */
+      html.dark-theme, html.dark-theme body {
+        background-color: #0a0a0a;
+        color: #ffffff;
+      }
+      
+      /* Light theme defaults (before CSS loads) */
+      html.light-theme, html.light-theme body {
+        background-color: #f9fafb;
+        color: #111827;
+      }
+      
+      #root {
+        min-height: 100vh;
+      }
+      
+      html.dark-theme #root {
+        background-color: #0a0a0a;
+      }
+      
+      html.light-theme #root {
+        background-color: #f9fafb;
+      }
+      
+      /* Performance: Font loading optimization */
+      @font-face {
+        font-family: system-ui;
+        font-display: swap;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

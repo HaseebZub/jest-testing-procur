@@ -1,0 +1,11 @@
+{
+  "testId": "TC-M02",
+  "route": "DELETE /api/chatbot/history",
+  "method": "DELETE",
+  "statusCode": 401,
+  "responseBody": {
+    "error": "Authentication failed",
+    "code": "AUTH_FAILED"
+  },
+  "timestamp": 1781456599983
+}

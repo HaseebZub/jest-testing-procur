@@ -1,0 +1,508 @@
+/**
+ * Theme Toggle Component Styles
+ * iOS-style modern toggle switch
+ */
+
+/* ============================================
+   TOGGLE WRAPPER
+   ============================================ */
+.theme-toggle-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.theme-toggle-label {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--theme-text-secondary, #A7ABB3);
+  white-space: nowrap;
+}
+
+/* ============================================
+   iOS-STYLE TOGGLE SWITCH
+   ============================================ */
+.theme-toggle-switch {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  outline: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.theme-toggle-switch:focus-visible {
+  outline: 2px solid var(--theme-accent, #E5E7EB);
+  outline-offset: 2px;
+  border-radius: 20px;
+}
+
+/* Track */
+.theme-toggle-track {
+  position: relative;
+  display: flex;
+  align-items: center;
+  background: var(--theme-border, #1F2430);
+  border-radius: 999px;
+  transition: background-color 0.3s ease;
+}
+
+/* Dark mode track - darker background */
+.theme-toggle-switch.dark .theme-toggle-track {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+}
+
+/* Light mode track - bright gradient */
+.theme-toggle-switch.light .theme-toggle-track {
+  background: linear-gradient(135deg, #74b9ff 0%, #0984e3 100%);
+}
+
+/* Thumb/Knob */
+.theme-toggle-thumb {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #FFFFFF;
+  border-radius: 50%;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  z-index: 2;
+}
+
+.theme-toggle-thumb svg {
+  color: #1F2430;
+}
+
+/* Dark mode - thumb on left */
+.theme-toggle-switch.dark .theme-toggle-thumb {
+  transform: translateX(0);
+}
+
+.theme-toggle-switch.dark .theme-toggle-thumb svg {
+  color: #6366f1;
+}
+
+/* Light mode - thumb on right */
+.theme-toggle-switch.light .theme-toggle-thumb svg {
+  color: #f59e0b;
+}
+
+/* Icons on track */
+.theme-toggle-icon {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0.7;
+  transition: opacity 0.3s ease;
+  z-index: 1;
+}
+
+.theme-toggle-icon-sun {
+  color: #ffd93d;
+}
+
+.theme-toggle-icon-moon {
+  color: #a8b3cf;
+}
+
+.theme-toggle-switch.dark .theme-toggle-icon-moon {
+  opacity: 1;
+}
+
+.theme-toggle-switch.dark .theme-toggle-icon-sun {
+  opacity: 0.3;
+}
+
+.theme-toggle-switch.light .theme-toggle-icon-sun {
+  opacity: 1;
+}
+
+.theme-toggle-switch.light .theme-toggle-icon-moon {
+  opacity: 0.3;
+}
+
+/* ============================================
+   SIZE VARIANTS
+   ============================================ */
+
+/* Small */
+.theme-toggle-switch.theme-toggle-small .theme-toggle-track {
+  width: 40px;
+  height: 22px;
+  padding: 0 4px;
+}
+
+.theme-toggle-switch.theme-toggle-small .theme-toggle-thumb {
+  width: 18px;
+  height: 18px;
+  left: 2px;
+}
+
+.theme-toggle-switch.theme-toggle-small.light .theme-toggle-thumb {
+  transform: translateX(18px);
+}
+
+.theme-toggle-switch.theme-toggle-small .theme-toggle-icon-sun {
+  left: 4px;
+}
+
+.theme-toggle-switch.theme-toggle-small .theme-toggle-icon-moon {
+  right: 4px;
+}
+
+/* Medium (default) */
+.theme-toggle-switch.theme-toggle-medium .theme-toggle-track {
+  width: 52px;
+  height: 28px;
+  padding: 0 6px;
+}
+
+.theme-toggle-switch.theme-toggle-medium .theme-toggle-thumb {
+  width: 22px;
+  height: 22px;
+  left: 3px;
+}
+
+.theme-toggle-switch.theme-toggle-medium.light .theme-toggle-thumb {
+  transform: translateX(24px);
+}
+
+.theme-toggle-switch.theme-toggle-medium .theme-toggle-icon-sun {
+  left: 6px;
+}
+
+.theme-toggle-switch.theme-toggle-medium .theme-toggle-icon-moon {
+  right: 6px;
+}
+
+/* Large */
+.theme-toggle-switch.theme-toggle-large .theme-toggle-track {
+  width: 64px;
+  height: 34px;
+  padding: 0 8px;
+}
+
+.theme-toggle-switch.theme-toggle-large .theme-toggle-thumb {
+  width: 28px;
+  height: 28px;
+  left: 3px;
+}
+
+.theme-toggle-switch.theme-toggle-large.light .theme-toggle-thumb {
+  transform: translateX(30px);
+}
+
+.theme-toggle-switch.theme-toggle-large .theme-toggle-icon-sun {
+  left: 8px;
+}
+
+.theme-toggle-switch.theme-toggle-large .theme-toggle-icon-moon {
+  right: 8px;
+}
+
+/* ============================================
+   COMPACT TOGGLE (Icon Only)
+   ============================================ */
+.theme-toggle-compact {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.theme-toggle-compact:hover {
+  background: var(--theme-hover, #1F2430);
+}
+
+.theme-toggle-compact-icon {
+  color: var(--theme-text-secondary, #A7ABB3);
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.theme-toggle-compact:hover .theme-toggle-compact-icon {
+  color: var(--theme-text, #FFFFFF);
+  transform: rotate(15deg);
+}
+
+/* Light theme compact icon */
+body.light-theme .theme-toggle-compact:hover {
+  background: #F5F5F5;
+}
+
+body.light-theme .theme-toggle-compact-icon {
+  color: #616161;
+}
+
+body.light-theme .theme-toggle-compact:hover .theme-toggle-compact-icon {
+  color: #212121;
+}
+
+/* ============================================
+   THEME SETTINGS PANEL
+   ============================================ */
+.theme-settings-panel {
+  padding: 24px;
+  background: var(--theme-card, #0C0F14);
+  border-radius: 16px;
+  border: 1px solid var(--theme-border, #1F2430);
+}
+
+.theme-settings-header {
+  margin-bottom: 20px;
+}
+
+.theme-settings-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--theme-text, #FFFFFF);
+  margin: 0 0 8px 0;
+}
+
+.theme-settings-description {
+  font-size: 14px;
+  color: var(--theme-text-secondary, #A7ABB3);
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* Theme Options Grid */
+.theme-settings-options {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+/* Theme Option Card */
+.theme-option-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 12px;
+  background: var(--theme-surface-alt, #13171F);
+  border: 2px solid var(--theme-border, #1F2430);
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.theme-option-card:hover {
+  border-color: var(--theme-accent, #E5E7EB);
+}
+
+.theme-option-card.active {
+  border-color: #3B82F6;
+  background: rgba(59, 130, 246, 0.1);
+}
+
+/* Theme Preview Mini */
+.theme-option-preview {
+  display: flex;
+  height: 80px;
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 12px;
+}
+
+.dark-preview {
+  background: #000000;
+}
+
+.light-preview {
+  background: #FAFAFA;
+}
+
+.theme-preview-sidebar {
+  width: 20%;
+}
+
+.dark-preview .theme-preview-sidebar {
+  background: #0C0F14;
+}
+
+.light-preview .theme-preview-sidebar {
+  background: #FFFFFF;
+  border-right: 1px solid #E0E0E0;
+}
+
+.theme-preview-content {
+  flex: 1;
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.theme-preview-header {
+  height: 12px;
+  border-radius: 4px;
+}
+
+.dark-preview .theme-preview-header {
+  background: #1F2430;
+}
+
+.light-preview .theme-preview-header {
+  background: #E0E0E0;
+}
+
+.theme-preview-cards {
+  flex: 1;
+  border-radius: 4px;
+}
+
+.dark-preview .theme-preview-cards {
+  background: #131820;
+}
+
+.light-preview .theme-preview-cards {
+  background: #FFFFFF;
+  border: 1px solid #E0E0E0;
+}
+
+/* Theme Option Info */
+.theme-option-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--theme-text, #FFFFFF);
+  font-weight: 500;
+}
+
+.theme-option-check {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #3B82F6;
+  color: #FFFFFF;
+  border-radius: 50%;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* Toggle Row */
+.theme-settings-toggle-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 20px;
+  border-top: 1px solid var(--theme-border, #1F2430);
+}
+
+.theme-toggle-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.theme-toggle-current {
+  font-size: 14px;
+  color: var(--theme-text-secondary, #A7ABB3);
+}
+
+.theme-toggle-current strong {
+  color: var(--theme-text, #FFFFFF);
+}
+
+/* ============================================
+   LIGHT THEME OVERRIDES
+   ============================================ */
+body.light-theme .theme-toggle-label {
+  color: #616161;
+}
+
+body.light-theme .theme-settings-panel {
+  background: #FFFFFF;
+  border-color: #E0E0E0;
+}
+
+body.light-theme .theme-settings-title {
+  color: #212121;
+}
+
+body.light-theme .theme-settings-description {
+  color: #616161;
+}
+
+body.light-theme .theme-option-card {
+  background: #F5F5F5;
+  border-color: #E0E0E0;
+}
+
+body.light-theme .theme-option-card:hover {
+  border-color: #BDBDBD;
+}
+
+body.light-theme .theme-option-card.active {
+  border-color: #3B82F6;
+  background: rgba(59, 130, 246, 0.05);
+}
+
+body.light-theme .theme-option-info {
+  color: #212121;
+}
+
+body.light-theme .theme-settings-toggle-row {
+  border-top-color: #E0E0E0;
+}
+
+body.light-theme .theme-toggle-current {
+  color: #616161;
+}
+
+body.light-theme .theme-toggle-current strong {
+  color: #212121;
+}
+
+body.light-theme .theme-toggle-track {
+  background: #E0E0E0;
+}
+
+/* ============================================
+   ANIMATIONS
+   ============================================ */
+.theme-toggle-switch.transitioning .theme-toggle-thumb {
+  animation: toggle-bounce 0.4s ease;
+}
+
+@keyframes toggle-bounce {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(0.9);
+  }
+}
+
+/* Ripple effect on click */
+.theme-toggle-switch::after {
+  content: '';
+  position: absolute;
+  inset: -4px;
+  border-radius: 999px;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.2) 0%, transparent 70%);
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.theme-toggle-switch:active::after {
+  opacity: 1;
+}

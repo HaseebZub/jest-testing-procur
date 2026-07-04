@@ -1,0 +1,11 @@
+{
+  "testId": "EC-09",
+  "route": "GET /api/auth/me with expired token",
+  "method": "GET",
+  "statusCode": 401,
+  "responseBody": {
+    "error": "Invalid token",
+    "code": "INVALID_TOKEN"
+  },
+  "timestamp": 1781439735001
+}

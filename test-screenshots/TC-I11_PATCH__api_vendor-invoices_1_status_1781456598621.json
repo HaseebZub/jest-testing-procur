@@ -1,0 +1,11 @@
+{
+  "testId": "TC-I11",
+  "route": "PATCH /api/vendor-invoices/1/status",
+  "method": "PATCH",
+  "statusCode": 401,
+  "responseBody": {
+    "error": "Authentication failed",
+    "code": "AUTH_FAILED"
+  },
+  "timestamp": 1781456598621
+}

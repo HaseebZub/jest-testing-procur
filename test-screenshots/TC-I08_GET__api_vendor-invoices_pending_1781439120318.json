@@ -1,0 +1,11 @@
+{
+  "testId": "TC-I08",
+  "route": "GET /api/vendor-invoices/pending",
+  "method": "GET",
+  "statusCode": 401,
+  "responseBody": {
+    "error": "No authentication token provided",
+    "code": "NO_TOKEN"
+  },
+  "timestamp": 1781439120318
+}

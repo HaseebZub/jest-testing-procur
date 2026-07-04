@@ -1,0 +1,10 @@
+{
+  "testId": "TC-B08",
+  "route": "GET /api/bids/compare/1/2",
+  "method": "GET",
+  "statusCode": 500,
+  "responseBody": {
+    "error": "column v.rating does not exist"
+  },
+  "timestamp": 1781439332799
+}

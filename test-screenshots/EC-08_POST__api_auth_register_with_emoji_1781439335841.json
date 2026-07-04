@@ -1,0 +1,21 @@
+{
+  "testId": "EC-08",
+  "route": "POST /api/auth/register with emoji",
+  "method": "POST",
+  "statusCode": 201,
+  "responseBody": {
+    "message": "User registered successfully",
+    "user": {
+      "id": 85,
+      "tenant_id": 13,
+      "name": "Emoji 🚀",
+      "email": "emoji1781439335682@test.com",
+      "role": "vendor",
+      "token_version": 0
+    },
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ODUsInRlbmFudElkIjoxMywicm9sZSI6InZlbmRvciIsImVtYWlsIjoiZW1vamkxNzgxNDM5MzM1NjgyQHRlc3QuY29tIiwidG9rZW5WZXJzaW9uIjowLCJ2ZW5kb3JJZCI6NDMsImlhdCI6MTc4MTQzOTMzNSwiZXhwIjoxNzgyMDQ0MTM1fQ.Adyk7V0UXKmtUlnVz3skLRe9RmlWqXvm1ey_gbvCWlo",
+    "organizationId": 13,
+    "emailSent": true
+  },
+  "timestamp": 1781439335841
+}

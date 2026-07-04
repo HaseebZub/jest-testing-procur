@@ -1,0 +1,10 @@
+{
+  "testId": "TC-A04",
+  "route": "POST /api/auth/login",
+  "method": "POST",
+  "statusCode": 401,
+  "responseBody": {
+    "error": "Wrong password"
+  },
+  "timestamp": 1781439735747
+}

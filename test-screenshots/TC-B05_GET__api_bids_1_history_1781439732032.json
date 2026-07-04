@@ -1,0 +1,10 @@
+{
+  "testId": "TC-B05",
+  "route": "GET /api/bids/1/history",
+  "method": "GET",
+  "statusCode": 404,
+  "responseBody": {
+    "error": "Bid not found"
+  },
+  "timestamp": 1781439732032
+}

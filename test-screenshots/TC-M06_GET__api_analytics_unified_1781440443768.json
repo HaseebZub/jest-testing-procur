@@ -1,0 +1,11 @@
+{
+  "testId": "TC-M06",
+  "route": "GET /api/analytics/unified",
+  "method": "GET",
+  "statusCode": 401,
+  "responseBody": {
+    "error": "Authentication failed",
+    "code": "AUTH_FAILED"
+  },
+  "timestamp": 1781440443768
+}

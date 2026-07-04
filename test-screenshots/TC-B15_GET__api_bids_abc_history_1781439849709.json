@@ -1,0 +1,11 @@
+{
+  "testId": "TC-B15",
+  "route": "GET /api/bids/abc/history",
+  "method": "GET",
+  "statusCode": 401,
+  "responseBody": {
+    "error": "Authentication failed",
+    "code": "AUTH_FAILED"
+  },
+  "timestamp": 1781439849709
+}

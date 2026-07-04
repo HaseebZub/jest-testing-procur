@@ -1,0 +1,11 @@
+{
+  "testId": "TC-R12",
+  "route": "PUT /api/rfqs/999999",
+  "method": "PUT",
+  "statusCode": 401,
+  "responseBody": {
+    "error": "Authentication failed",
+    "code": "AUTH_FAILED"
+  },
+  "timestamp": 1781456601722
+}

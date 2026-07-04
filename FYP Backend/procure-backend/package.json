@@ -1,0 +1,39 @@
+{
+  "name": "procure-backend",
+  "version": "1.0.0",
+  "description": "ProcureSense AI Backend API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "setup-db": "node src/config/setup.js",
+    "seed-users": "node register_sample_users.js",
+    "init": "npm run setup-db && npm run seed-users",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "procurement",
+    "erp",
+    "ai",
+    "saas"
+  ],
+  "author": "ProcureSense AI Team",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "express-validator": "^7.3.1",
+    "google-auth-library": "^10.5.0",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^2.1.0",
+    "nodemailer": "^7.0.11",
+    "nodemon": "^3.1.11",
+    "pg": "^8.16.3",
+    "pg-hstore": "^2.3.4",
+    "sequelize": "^6.37.7"
+  }
+}

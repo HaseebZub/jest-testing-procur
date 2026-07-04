@@ -1,0 +1,10 @@
+{
+  "testId": "TC-M16",
+  "route": "POST /api/tenants",
+  "method": "POST",
+  "statusCode": 400,
+  "responseBody": {
+    "error": "Tenant with this email already exists"
+  },
+  "timestamp": 1781439117892
+}

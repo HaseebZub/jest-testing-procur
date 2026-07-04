@@ -1,0 +1,11 @@
+{
+  "testId": "TC-M07",
+  "route": "POST /api/analytics/unified/csv",
+  "method": "POST",
+  "statusCode": 401,
+  "responseBody": {
+    "error": "No authentication token provided",
+    "code": "NO_TOKEN"
+  },
+  "timestamp": 1781439273561
+}

@@ -1,0 +1,10 @@
+{
+  "testId": "TC-A11",
+  "route": "POST /api/auth/register",
+  "method": "POST",
+  "statusCode": 403,
+  "responseBody": {
+    "error": "Take permission from Super Admin Muneeb"
+  },
+  "timestamp": 1781439336775
+}

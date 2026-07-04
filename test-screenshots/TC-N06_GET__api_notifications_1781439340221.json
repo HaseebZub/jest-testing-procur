@@ -1,0 +1,11 @@
+{
+  "testId": "TC-N06",
+  "route": "GET /api/notifications",
+  "method": "GET",
+  "statusCode": 401,
+  "responseBody": {
+    "error": "No authentication token provided",
+    "code": "NO_TOKEN"
+  },
+  "timestamp": 1781439340221
+}

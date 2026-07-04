@@ -1,0 +1,11 @@
+{
+  "testId": "EC-06",
+  "route": "GET /api/auth/me with disallowed Origin",
+  "method": "GET",
+  "statusCode": 401,
+  "responseBody": {
+    "error": "Authentication failed",
+    "code": "AUTH_FAILED"
+  },
+  "timestamp": 1781456597820
+}

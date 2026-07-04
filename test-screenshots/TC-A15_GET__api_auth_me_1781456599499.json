@@ -1,0 +1,11 @@
+{
+  "testId": "TC-A15",
+  "route": "GET /api/auth/me",
+  "method": "GET",
+  "statusCode": 401,
+  "responseBody": {
+    "error": "Authentication failed",
+    "code": "AUTH_FAILED"
+  },
+  "timestamp": 1781456599499
+}

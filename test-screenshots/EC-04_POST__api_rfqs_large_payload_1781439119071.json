@@ -1,0 +1,10 @@
+{
+  "testId": "EC-04",
+  "route": "POST /api/rfqs large payload",
+  "method": "POST",
+  "statusCode": 413,
+  "responseBody": {
+    "error": "request entity too large"
+  },
+  "timestamp": 1781439119071
+}

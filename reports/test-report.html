@@ -1,0 +1,1091 @@
+
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Test Report</title>
+<style>
+  :root{--bg:#0f1724;--card:#0b1220;--muted:#94a3b8;--accent:#7c3aed;--success:#10b981;--danger:#ef4444;--glass: rgba(255,255,255,0.03)}
+  body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial;background:linear-gradient(135deg,#071126 0%, #0b1220 100%);color:#e6eef8;margin:0;padding:36px}
+  .container{max-width:1100px;margin:0 auto}
+  h1{margin:0 0 12px;font-weight:700}
+  .summary{display:flex;gap:16px;margin:18px 0 28px}
+  .card{flex:1;padding:18px;border-radius:12px;background:var(--glass);box-shadow:0 6px 18px rgba(2,6,23,0.6);display:flex;flex-direction:column;align-items:flex-start}
+  .card .num{font-size:28px;font-weight:700}
+  .card .label{font-size:12px;color:var(--muted)}
+  .card.success{border-left:4px solid var(--success)}
+  .card.danger{border-left:4px solid var(--danger)}
+  .card.info{border-left:4px solid var(--accent)}
+  .card.muted{border-left:4px solid #64748b}
+  section.suite{background:rgba(255,255,255,0.02);border-radius:10px;padding:12px;margin-bottom:12px}
+  section.suite header{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+  .suite-title{font-weight:600}
+  .suite-meta{font-size:12px;color:var(--muted)}
+  .test-row{display:flex;justify-content:space-between;padding:10px;border-radius:8px;margin:6px 0;background:linear-gradient(90deg, rgba(255,255,255,0.012), transparent)}
+  .test-row.passed{border-left:4px solid var(--success)}
+  .test-row.failed{border-left:4px solid var(--danger)}
+  .test-title{flex:1;padding-right:12px}
+  .test-status{min-width:80px;text-transform:uppercase;font-weight:700;color:#fff}
+  pre.failure{background:#05060a;color:#ffdede;padding:10px;border-radius:8px;overflow:auto;margin:8px 0}
+  footer{margin-top:24px;color:var(--muted);font-size:13px}
+  @media (max-width:700px){.summary{flex-direction:column}}
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>Automated Test Report</h1>
+  
+  <div class="summary">
+    <div class="card success">
+      <div class="num">139</div>
+      <div class="label">Passed</div>
+    </div>
+    <div class="card danger">
+      <div class="num">11</div>
+      <div class="label">Failed</div>
+    </div>
+    <div class="card info">
+      <div class="num">150</div>
+      <div class="label">Total Tests</div>
+    </div>
+    <div class="card muted">
+      <div class="num">9</div>
+      <div class="label">Suites</div>
+    </div>
+  </div>
+  
+  
+      <section class="suite failed">
+        <header>
+          <div class="suite-title">C:\Users\abdul\OneDrive\Desktop\testing ProcureSense Ai\FYP_Project\tests\bid.test.js</div>
+          <div class="suite-meta">19 passed / 1 failed • 1537ms</div>
+        </header>
+        <div class="tests">
+      <div class="test-row passed">
+        <div class="test-title">Bid Routes - bid.test.js [TC-B01] should submit a bid (vendor only) with attachments and pass deadline check</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Bid Routes - bid.test.js [TC-B02] should update a bid (vendor)</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Bid Routes - bid.test.js [TC-B03] should withdraw a bid (vendor)</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Bid Routes - bid.test.js [TC-B04] should list vendor own bids</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Bid Routes - bid.test.js [TC-B05] should get bid history</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Bid Routes - bid.test.js [TC-B06] should allow evaluate bids for RFQ by PO/admin</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Bid Routes - bid.test.js [TC-B07] should return bid ranking</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Bid Routes - bid.test.js [TC-B08] should compare two bids (proc/admin)</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Bid Routes - bid.test.js [TC-B09] should approve a bid (proc/admin)</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Bid Routes - bid.test.js [TC-B10] should reject a bid (proc/admin)</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Bid Routes - bid.test.js [TC-B11] should reject bid submission by non-vendor</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Bid Routes - bid.test.js [TC-B12] should return 400 for invalid bid payload</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Bid Routes - bid.test.js [TC-B13] should handle deadline passed gracefully</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Bid Routes - bid.test.js [TC-B14] should protect endpoints from invalid tokens</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Bid Routes - bid.test.js [TC-B15] should validate path params are integers</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Bid Routes - bid.test.js [TC-B16] should return 403 for unauthorized approve attempt</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Bid Routes - bid.test.js [TC-B17] should return JSON error structure on failure</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row failed">
+        <div class="test-title">Bid Routes - bid.test.js [TC-B18] should handle concurrent bid submissions (race) gracefully</div>
+        <div class="test-status">FAILED</div>
+      </div>
+      <pre class="failure">Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoBeTruthy[2m()[22m
+
+Received: [31mfalse[39m
+    at Object.toBeTruthy (C:\Users\abdul\OneDrive\Desktop\testing ProcureSense Ai\FYP_Project\tests\bid.test.js:176:87)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)</pre>
+    
+      <div class="test-row passed">
+        <div class="test-title">Bid Routes - bid.test.js [TC-B19] should return 401 when no token provided</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Bid Routes - bid.test.js [TC-B20] should support retrieving bid compare endpoint access control</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    </div>
+      </section>
+    
+
+      <section class="suite failed">
+        <header>
+          <div class="suite-title">C:\Users\abdul\OneDrive\Desktop\testing ProcureSense Ai\FYP_Project\tests\edge.test.js</div>
+          <div class="suite-meta">13 passed / 2 failed • 1408ms</div>
+        </header>
+        <div class="tests">
+      <div class="test-row failed">
+        <div class="test-title">Edge Cases - edge.test.js [EC-01] Rate limiting: rapid login attempts</div>
+        <div class="test-status">FAILED</div>
+      </div>
+      <pre class="failure">Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoBeTruthy[2m()[22m
+
+Received: [31mfalse[39m
+    at Object.toBeTruthy (C:\Users\abdul\OneDrive\Desktop\testing ProcureSense Ai\FYP_Project\tests\edge.test.js:14:119)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)</pre>
+    
+      <div class="test-row passed">
+        <div class="test-title">Edge Cases - edge.test.js [EC-02] JWT tampering should be rejected</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Edge Cases - edge.test.js [EC-03] Race condition: concurrent bid submits</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Edge Cases - edge.test.js [EC-04] Large payload 10MB JSON</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Edge Cases - edge.test.js [EC-05] Tenant isolation: access other tenant resource</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Edge Cases - edge.test.js [EC-06] CORS disallowed origin check (best-effort)</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Edge Cases - edge.test.js [EC-07] Method not allowed</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row failed">
+        <div class="test-title">Edge Cases - edge.test.js [EC-08] Unicode/emoji in text fields</div>
+        <div class="test-status">FAILED</div>
+      </div>
+      <pre class="failure">Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoContain[2m([22m[32mexpected[39m[2m) // indexOf[22m
+
+Expected value: [32m500[39m
+Received array: [31m[201, 400][39m
+    at Object.toContain (C:\Users\abdul\OneDrive\Desktop\testing ProcureSense Ai\FYP_Project\tests\edge.test.js:80:24)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)</pre>
+    
+      <div class="test-row passed">
+        <div class="test-title">Edge Cases - edge.test.js [EC-09] Expired token should be rejected</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Edge Cases - edge.test.js [EC-10] Missing Content-Type handling</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Edge Cases - edge.test.js [EC-11] Pagination at scale (best-effort)</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Edge Cases - edge.test.js [EC-12] Null required fields handling</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Edge Cases - edge.test.js [EC-13] Boolean coercion in status patch</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Edge Cases - edge.test.js [EC-14] Empty file upload handling</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Edge Cases - edge.test.js [EC-15] Soft-deleted record access returns 404</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    </div>
+      </section>
+    
+
+      <section class="suite failed">
+        <header>
+          <div class="suite-title">C:\Users\abdul\OneDrive\Desktop\testing ProcureSense Ai\FYP_Project\tests\invoice.test.js</div>
+          <div class="suite-meta">15 passed / 1 failed • 568ms</div>
+        </header>
+        <div class="tests">
+      <div class="test-row failed">
+        <div class="test-title">Invoice Routes - invoice.test.js [TC-I01] should compare two invoices via file upload (proc/admin)</div>
+        <div class="test-status">FAILED</div>
+      </div>
+      <pre class="failure">Error: read ECONNRESET
+    at TCP.onStreamRead (node:internal/stream_base_commons:216:20)</pre>
+    
+      <div class="test-row passed">
+        <div class="test-title">Invoice Routes - invoice.test.js [TC-I02] should get comparison by id</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Invoice Routes - invoice.test.js [TC-I03] should list comparisons</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Invoice Routes - invoice.test.js [TC-I04] should approve a comparison</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Invoice Routes - invoice.test.js [TC-I05] should flag a comparison</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Invoice Routes - invoice.test.js [TC-I06] should submit vendor invoice (vendor only) with file upload</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Invoice Routes - invoice.test.js [TC-I07] should list vendor invoices for vendor</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Invoice Routes - invoice.test.js [TC-I08] should list pending invoices for proc/admin</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Invoice Routes - invoice.test.js [TC-I09] should list processed invoices for proc/admin</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Invoice Routes - invoice.test.js [TC-I10] should list all invoices for admin</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Invoice Routes - invoice.test.js [TC-I11] should update invoice status (proc/admin)</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Invoice Routes - invoice.test.js [TC-I12] should reject invoice compare when files missing</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Invoice Routes - invoice.test.js [TC-I13] should validate compare id param</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Invoice Routes - invoice.test.js [TC-I14] should protect vendor submit from non-vendors</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Invoice Routes - invoice.test.js [TC-I15] should return 401 for invoice endpoints without token</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Invoice Routes - invoice.test.js [TC-I16] should return proper error structure on failure</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    </div>
+      </section>
+    
+
+      <section class="suite failed">
+        <header>
+          <div class="suite-title">C:\Users\abdul\OneDrive\Desktop\testing ProcureSense Ai\FYP_Project\tests\auth.test.js</div>
+          <div class="suite-meta">17 passed / 6 failed • 1003ms</div>
+        </header>
+        <div class="tests">
+      <div class="test-row failed">
+        <div class="test-title">Auth Routes - auth.test.js [TC-A01] should register a new user and return token</div>
+        <div class="test-status">FAILED</div>
+      </div>
+      <pre class="failure">Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoContain[2m([22m[32mexpected[39m[2m) // indexOf[22m
+
+Expected value: [32m500[39m
+Received array: [31m[201, 400, 409][39m
+    at Object.toContain (C:\Users\abdul\OneDrive\Desktop\testing ProcureSense Ai\FYP_Project\tests\auth.test.js:49:29)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)</pre>
+    
+      <div class="test-row passed">
+        <div class="test-title">Auth Routes - auth.test.js [TC-A02] should fail registration when required fields missing</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row failed">
+        <div class="test-title">Auth Routes - auth.test.js [TC-A03] should login with valid credentials</div>
+        <div class="test-status">FAILED</div>
+      </div>
+      <pre class="failure">Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoContain[2m([22m[32mexpected[39m[2m) // indexOf[22m
+
+Expected value: [32m500[39m
+Received array: [31m[200, 401, 404][39m
+    at Object.toContain (C:\Users\abdul\OneDrive\Desktop\testing ProcureSense Ai\FYP_Project\tests\auth.test.js:68:29)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)</pre>
+    
+      <div class="test-row failed">
+        <div class="test-title">Auth Routes - auth.test.js [TC-A04] should reject login with wrong password</div>
+        <div class="test-status">FAILED</div>
+      </div>
+      <pre class="failure">Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoContain[2m([22m[32mexpected[39m[2m) // indexOf[22m
+
+Expected value: [32m500[39m
+Received array: [31m[401, 404][39m
+    at Object.toContain (C:\Users\abdul\OneDrive\Desktop\testing ProcureSense Ai\FYP_Project\tests\auth.test.js:78:24)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)</pre>
+    
+      <div class="test-row passed">
+        <div class="test-title">Auth Routes - auth.test.js [TC-A05] should get current user profile with valid token</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Auth Routes - auth.test.js [TC-A06] should return 401 for /api/auth/me without token</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Auth Routes - auth.test.js [TC-A07] should update profile with valid token</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Auth Routes - auth.test.js [TC-A08] should fail profile update for missing fields</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Auth Routes - auth.test.js [TC-A09] should change password with valid current password</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Auth Routes - auth.test.js [TC-A10] should reject password change with wrong current password</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Auth Routes - auth.test.js [TC-A11] should not create admin if not super-admin email</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Auth Routes - auth.test.js [TC-A12] should allow Google OAuth endpoint to be called</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row failed">
+        <div class="test-title">Auth Routes - auth.test.js [TC-A13] should return appropriate error when logging in non-existing user</div>
+        <div class="test-status">FAILED</div>
+      </div>
+      <pre class="failure">Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoContain[2m([22m[32mexpected[39m[2m) // indexOf[22m
+
+Expected value: [32m500[39m
+Received array: [31m[404, 401][39m
+    at Object.toContain (C:\Users\abdul\OneDrive\Desktop\testing ProcureSense Ai\FYP_Project\tests\auth.test.js:154:24)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)</pre>
+    
+      <div class="test-row passed">
+        <div class="test-title">Auth Routes - auth.test.js [TC-A14] should return 400 on registering vendor without companyName</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Auth Routes - auth.test.js [TC-A15] should include vendor profile on /me for vendor role</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row failed">
+        <div class="test-title">Auth Routes - auth.test.js [TC-A16] should prevent admin login if not allowed (super-admin restriction)</div>
+        <div class="test-status">FAILED</div>
+      </div>
+      <pre class="failure">Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoContain[2m([22m[32mexpected[39m[2m) // indexOf[22m
+
+Expected value: [32m500[39m
+Received array: [31m[403, 404][39m
+    at Object.toContain (C:\Users\abdul\OneDrive\Desktop\testing ProcureSense Ai\FYP_Project\tests\auth.test.js:173:24)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)</pre>
+    
+      <div class="test-row passed">
+        <div class="test-title">Auth Routes - auth.test.js [TC-A17] should return 500 for malformed register payload gracefully</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Auth Routes - auth.test.js [TC-A18] should support profile updates for admin</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Auth Routes - auth.test.js [TC-A19] should reject profile update when email already in use</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Auth Routes - auth.test.js [TC-A20] should enforce password complexity rules</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row failed">
+        <div class="test-title">Auth Routes - auth.test.js [TC-A21] should reflect token version increment after reset flows</div>
+        <div class="test-status">FAILED</div>
+      </div>
+      <pre class="failure">Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoContain[2m([22m[32mexpected[39m[2m) // indexOf[22m
+
+Expected value: [32m500[39m
+Received array: [31m[200, 401, 404][39m
+    at Object.toContain (C:\Users\abdul\OneDrive\Desktop\testing ProcureSense Ai\FYP_Project\tests\auth.test.js:204:29)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)</pre>
+    
+      <div class="test-row passed">
+        <div class="test-title">Auth Routes - auth.test.js [TC-A22] should return JSON error shape on server errors</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Auth Routes - auth.test.js [TC-A23] should not expose sensitive fields in responses</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    </div>
+      </section>
+    
+
+      <section class="suite failed">
+        <header>
+          <div class="suite-title">C:\Users\abdul\OneDrive\Desktop\testing ProcureSense Ai\FYP_Project\tests\misc.test.js</div>
+          <div class="suite-meta">19 passed / 1 failed • 536ms</div>
+        </header>
+        <div class="tests">
+      <div class="test-row passed">
+        <div class="test-title">Misc/Admin Routes - misc.test.js [TC-M01] should send chatbot message</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Misc/Admin Routes - misc.test.js [TC-M02] should clear chatbot history</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Misc/Admin Routes - misc.test.js [TC-M03] should get dashboard statistics</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Misc/Admin Routes - misc.test.js [TC-M04] should get dashboard trend</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Misc/Admin Routes - misc.test.js [TC-M05] should access analytics quick</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Misc/Admin Routes - misc.test.js [TC-M06] should access analytics unified</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Misc/Admin Routes - misc.test.js [TC-M07] should post analytics unified csv</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Misc/Admin Routes - misc.test.js [TC-M08] should get forecasting insights</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Misc/Admin Routes - misc.test.js [TC-M09] should get spend analysis</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Misc/Admin Routes - misc.test.js [TC-M10] should get report schedules</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Misc/Admin Routes - misc.test.js [TC-M11] should create a report schedule</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Misc/Admin Routes - misc.test.js [TC-M12] should update a report schedule</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Misc/Admin Routes - misc.test.js [TC-M13] should get and update system settings (admin)</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Misc/Admin Routes - misc.test.js [TC-M14] should list roles</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Misc/Admin Routes - misc.test.js [TC-M15] should update role permissions</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row failed">
+        <div class="test-title">Misc/Admin Routes - misc.test.js [TC-M16] should create tenant (public)</div>
+        <div class="test-status">FAILED</div>
+      </div>
+      <pre class="failure">Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoContain[2m([22m[32mexpected[39m[2m) // indexOf[22m
+
+Expected value: [32m500[39m
+Received array: [31m[201, 400][39m
+    at Object.toContain (C:\Users\abdul\OneDrive\Desktop\testing ProcureSense Ai\FYP_Project\tests\misc.test.js:112:24)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)</pre>
+    
+      <div class="test-row passed">
+        <div class="test-title">Misc/Admin Routes - misc.test.js [TC-M17] should list tenants (admin)</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Misc/Admin Routes - misc.test.js [TC-M18] should validate admin system-settings update payload</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Misc/Admin Routes - misc.test.js [TC-M19] should return 401 for protected admin endpoints without token</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Misc/Admin Routes - misc.test.js [TC-M20] should return consistent error shapes</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    </div>
+      </section>
+    
+
+      <section class="suite passed">
+        <header>
+          <div class="suite-title">C:\Users\abdul\OneDrive\Desktop\testing ProcureSense Ai\FYP_Project\tests\contract.test.js</div>
+          <div class="suite-meta">16 passed / 0 failed • 552ms</div>
+        </header>
+        <div class="tests">
+      <div class="test-row passed">
+        <div class="test-title">Contract Routes - contract.test.js [TC-C01] should list contracts</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Contract Routes - contract.test.js [TC-C02] should create a contract (proc/admin)</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Contract Routes - contract.test.js [TC-C03] should get contract by id</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Contract Routes - contract.test.js [TC-C04] should update contract (proc/admin)</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Contract Routes - contract.test.js [TC-C05] should delete contract (proc/admin) when pending</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Contract Routes - contract.test.js [TC-C06] should approve contract (admin)</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Contract Routes - contract.test.js [TC-C07] should reject contract (admin)</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Contract Routes - contract.test.js [TC-C08] should terminate contract (admin)</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Contract Routes - contract.test.js [TC-C09] should renew contract (proc/admin)</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Contract Routes - contract.test.js [TC-C10] should return contract PDF</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Contract Routes - contract.test.js [TC-C11] should return 401 for unauthenticated create</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Contract Routes - contract.test.js [TC-C12] should validate create payload</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Contract Routes - contract.test.js [TC-C13] should return 404 for non-existent contract PDF</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Contract Routes - contract.test.js [TC-C14] should protect contract endpoints from vendor create</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Contract Routes - contract.test.js [TC-C15] should return proper error shape on failure</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Contract Routes - contract.test.js [TC-C16] should allow admin to view pending contracts list</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    </div>
+      </section>
+    
+
+      <section class="suite passed">
+        <header>
+          <div class="suite-title">C:\Users\abdul\OneDrive\Desktop\testing ProcureSense Ai\FYP_Project\tests\vendor.test.js</div>
+          <div class="suite-meta">18 passed / 0 failed • 431ms</div>
+        </header>
+        <div class="tests">
+      <div class="test-row passed">
+        <div class="test-title">Vendor Routes - vendor.test.js [TC-V01] should create a vendor (admin/proc)</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Vendor Routes - vendor.test.js [TC-V02] should require auth for GET /api/vendors</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Vendor Routes - vendor.test.js [TC-V03] should return vendor list for authenticated user</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Vendor Routes - vendor.test.js [TC-V04] should return comparison-data for tenant</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Vendor Routes - vendor.test.js [TC-V05] should get vendor by id</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Vendor Routes - vendor.test.js [TC-V06] should update vendor (proc/admin)</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Vendor Routes - vendor.test.js [TC-V07] should prevent non-admin from deleting vendor</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Vendor Routes - vendor.test.js [TC-V08] should delete vendor with admin role or fail gracefully</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Vendor Routes - vendor.test.js [TC-V09] should update vendor status (proc/admin)</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Vendor Routes - vendor.test.js [TC-V10] should fail create vendor without required fields</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Vendor Routes - vendor.test.js [TC-V11] should return 401 for vendor endpoints with invalid token</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Vendor Routes - vendor.test.js [TC-V12] should not allow status patch with invalid body</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Vendor Routes - vendor.test.js [TC-V13] should list vendors with query params</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Vendor Routes - vendor.test.js [TC-V14] should handle vendor comparison CSV endpoint errors gracefully</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Vendor Routes - vendor.test.js [TC-V15] should return 404 for unknown vendor id</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Vendor Routes - vendor.test.js [TC-V16] should accept valid vendor creation payload</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Vendor Routes - vendor.test.js [TC-V17] should return vendor metrics for comparison endpoint</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Vendor Routes - vendor.test.js [TC-V18] should protect vendor endpoints from guest access</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    </div>
+      </section>
+    
+
+      <section class="suite passed">
+        <header>
+          <div class="suite-title">C:\Users\abdul\OneDrive\Desktop\testing ProcureSense Ai\FYP_Project\tests\rfq.test.js</div>
+          <div class="suite-meta">15 passed / 0 failed • 371ms</div>
+        </header>
+        <div class="tests">
+      <div class="test-row passed">
+        <div class="test-title">RFQ Routes - rfq.test.js [TC-R01] should create RFQ with multipart upload and valid due date</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">RFQ Routes - rfq.test.js [TC-R02] should reject RFQ creation with past due date</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">RFQ Routes - rfq.test.js [TC-R03] should list RFQs</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">RFQ Routes - rfq.test.js [TC-R04] should get RFQ by id</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">RFQ Routes - rfq.test.js [TC-R05] should update RFQ with file upload and future due date</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">RFQ Routes - rfq.test.js [TC-R06] should delete RFQ (proc/admin)</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">RFQ Routes - rfq.test.js [TC-R07] should list bids for RFQ</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">RFQ Routes - rfq.test.js [TC-R08] should return 401 for create RFQ without token</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">RFQ Routes - rfq.test.js [TC-R09] should return 400 for invalid multipart payload</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">RFQ Routes - rfq.test.js [TC-R10] should not allow vendor to create RFQ</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">RFQ Routes - rfq.test.js [TC-R11] should validate due date minimum 1 hour ahead</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">RFQ Routes - rfq.test.js [TC-R12] should return 404 for updating non-existent RFQ</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">RFQ Routes - rfq.test.js [TC-R13] should reject delete without proper role</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">RFQ Routes - rfq.test.js [TC-R14] should return JSON error format for bad requests</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">RFQ Routes - rfq.test.js [TC-R15] should allow retrieving empty bids list gracefully</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    </div>
+      </section>
+    
+
+      <section class="suite passed">
+        <header>
+          <div class="suite-title">C:\Users\abdul\OneDrive\Desktop\testing ProcureSense Ai\FYP_Project\tests\notification.test.js</div>
+          <div class="suite-meta">7 passed / 0 failed • 290ms</div>
+        </header>
+        <div class="tests">
+      <div class="test-row passed">
+        <div class="test-title">Notification Routes - notification.test.js [TC-N01] should list notifications for current user</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Notification Routes - notification.test.js [TC-N02] should mark all notifications as read</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Notification Routes - notification.test.js [TC-N03] should mark a notification as read</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Notification Routes - notification.test.js [TC-N04] should delete a notification</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Notification Routes - notification.test.js [TC-N05] should clear all notifications</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Notification Routes - notification.test.js [TC-N06] should return 401 for notifications routes without token</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    
+      <div class="test-row passed">
+        <div class="test-title">Notification Routes - notification.test.js [TC-N07] should validate notification id param</div>
+        <div class="test-status">PASSED</div>
+      </div>
+      
+    </div>
+      </section>
+    
+  <footer>Generated: 14/06/2026, 10:13:55 pm</footer>
+</div>
+</body>
+</html>

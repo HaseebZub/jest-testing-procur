@@ -1,0 +1,11 @@
+{
+  "testId": "TC-V14",
+  "route": "POST /api/vendor-comparison/parse-csv",
+  "method": "POST",
+  "statusCode": 401,
+  "responseBody": {
+    "error": "Authentication failed",
+    "code": "AUTH_FAILED"
+  },
+  "timestamp": 1781440443213
+}

@@ -1,0 +1,11 @@
+{
+  "testId": "TC-V11",
+  "route": "GET /api/vendors",
+  "method": "GET",
+  "statusCode": 401,
+  "responseBody": {
+    "error": "Invalid token format",
+    "code": "INVALID_TOKEN_FORMAT"
+  },
+  "timestamp": 1781439275123
+}

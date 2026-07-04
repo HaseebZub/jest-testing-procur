@@ -1,0 +1,11 @@
+{
+  "testId": "TC-R03",
+  "route": "GET /api/rfqs",
+  "method": "GET",
+  "statusCode": 401,
+  "responseBody": {
+    "error": "Authentication failed",
+    "code": "AUTH_FAILED"
+  },
+  "timestamp": 1781440445056
+}

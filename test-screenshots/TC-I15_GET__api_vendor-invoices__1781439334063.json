@@ -1,0 +1,11 @@
+{
+  "testId": "TC-I15",
+  "route": "GET /api/vendor-invoices/",
+  "method": "GET",
+  "statusCode": 401,
+  "responseBody": {
+    "error": "No authentication token provided",
+    "code": "NO_TOKEN"
+  },
+  "timestamp": 1781439334063
+}

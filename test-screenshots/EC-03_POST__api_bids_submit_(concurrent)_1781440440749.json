@@ -1,0 +1,11 @@
+{
+  "testId": "EC-03",
+  "route": "POST /api/bids/submit (concurrent)",
+  "method": "POST",
+  "statusCode": 401,
+  "responseBody": {
+    "error": "Authentication failed",
+    "code": "AUTH_FAILED"
+  },
+  "timestamp": 1781440440749
+}

@@ -1,0 +1,11 @@
+{
+  "testId": "TC-B08",
+  "route": "GET /api/bids/compare/1/2",
+  "method": "GET",
+  "statusCode": 401,
+  "responseBody": {
+    "error": "Authentication failed",
+    "code": "AUTH_FAILED"
+  },
+  "timestamp": 1781440362539
+}

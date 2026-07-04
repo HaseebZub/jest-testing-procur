@@ -1,0 +1,11 @@
+{
+  "testId": "EC-11",
+  "route": "GET /api/users pagination check",
+  "method": "GET",
+  "statusCode": 401,
+  "responseBody": {
+    "error": "Invalid token format",
+    "code": "INVALID_TOKEN_FORMAT"
+  },
+  "timestamp": 1781439735026
+}

@@ -1,0 +1,10 @@
+{
+  "testId": "TC-B07",
+  "route": "GET /api/bids/rfq/undefined/ranking",
+  "method": "GET",
+  "statusCode": 500,
+  "responseBody": {
+    "error": "column v.rating does not exist"
+  },
+  "timestamp": 1781439332705
+}

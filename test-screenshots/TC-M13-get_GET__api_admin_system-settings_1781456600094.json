@@ -1,0 +1,11 @@
+{
+  "testId": "TC-M13-get",
+  "route": "GET /api/admin/system-settings",
+  "method": "GET",
+  "statusCode": 401,
+  "responseBody": {
+    "error": "Authentication failed",
+    "code": "AUTH_FAILED"
+  },
+  "timestamp": 1781456600094
+}

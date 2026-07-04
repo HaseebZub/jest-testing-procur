@@ -1,0 +1,11 @@
+{
+  "testId": "TC-C15",
+  "route": "GET /api/contracts/abc",
+  "method": "GET",
+  "statusCode": 401,
+  "responseBody": {
+    "error": "Authentication failed",
+    "code": "AUTH_FAILED"
+  },
+  "timestamp": 1781456600817
+}

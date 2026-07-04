@@ -1,0 +1,11 @@
+{
+  "testId": "TC-I07",
+  "route": "GET /api/vendor-invoices/",
+  "method": "GET",
+  "statusCode": 401,
+  "responseBody": {
+    "error": "Authentication failed",
+    "code": "AUTH_FAILED"
+  },
+  "timestamp": 1781456598590
+}

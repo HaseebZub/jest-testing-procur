@@ -1,0 +1,11 @@
+{
+  "testId": "TC-I06",
+  "route": "POST /api/vendor-invoices/submit",
+  "method": "POST",
+  "statusCode": 401,
+  "responseBody": {
+    "error": "Authentication failed",
+    "code": "AUTH_FAILED"
+  },
+  "timestamp": 1781440444518
+}

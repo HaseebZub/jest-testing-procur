@@ -1,0 +1,8 @@
+{
+  "testId": "TC-B04",
+  "route": "GET /api/bids/my-bids",
+  "method": "GET",
+  "statusCode": 200,
+  "responseBody": [],
+  "timestamp": 1781439332513
+}

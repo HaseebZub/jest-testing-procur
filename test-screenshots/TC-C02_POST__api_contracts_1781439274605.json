@@ -1,0 +1,11 @@
+{
+  "testId": "TC-C02",
+  "route": "POST /api/contracts",
+  "method": "POST",
+  "statusCode": 401,
+  "responseBody": {
+    "error": "No authentication token provided",
+    "code": "NO_TOKEN"
+  },
+  "timestamp": 1781439274605
+}

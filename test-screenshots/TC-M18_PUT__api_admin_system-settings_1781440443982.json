@@ -1,0 +1,11 @@
+{
+  "testId": "TC-M18",
+  "route": "PUT /api/admin/system-settings",
+  "method": "PUT",
+  "statusCode": 401,
+  "responseBody": {
+    "error": "Authentication failed",
+    "code": "AUTH_FAILED"
+  },
+  "timestamp": 1781440443982
+}

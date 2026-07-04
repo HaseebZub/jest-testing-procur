@@ -1,0 +1,230 @@
+/**
+ * UNIFIED THEME SYSTEM - Semantic Variables
+ * Enterprise-grade Dark/Light Mode Support
+ * 
+ * This file defines properly named semantic CSS variables
+ * that work correctly across both themes.
+ */
+
+/* ============================================
+   ROOT VARIABLES (Dark Theme Default)
+   ============================================ */
+
+:root {
+    /* Background Colors */
+    --bg-primary: #000000;
+    --bg-secondary: #0A0A0A;
+    --bg-tertiary: #0C0F14;
+    --bg-elevated: #13171F;
+    --bg-surface: #1F2430;
+
+    /* Text Colors */
+    --text-primary: #FFFFFF;
+    --text-secondary: #A7ABB3;
+    --text-tertiary: #9CA3AF;
+    --text-muted: #6B7280;
+    --text-disabled: #4B5563;
+
+    /* Border Colors */
+    --border-primary: #1F2430;
+    --border-secondary: #2A3540;
+    --border-tertiary: rgba(255, 255, 255, 0.08);
+    --border-hover: rgba(255, 255, 255, 0.12);
+    --border-focus: rgba(255, 255, 255, 0.2);
+
+    /* Interactive States */
+    --interactive-hover: #1F2430;
+    --interactive-active: #2A3540;
+    --interactive-disabled: #13171F;
+
+    /* Glassmorphism */
+    --glass-bg: rgba(31, 31, 31, 0.6);
+    --glass-bg-hover: rgba(45, 45, 45, 0.8);
+    --glass-border: rgba(255, 255, 255, 0.08);
+    --glass-blur: 20px;
+
+    /* Shadows */
+    --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.4);
+    --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.5);
+    --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.6);
+    --shadow-xl: 0 12px 48px rgba(0, 0, 0, 0.7);
+    --shadow-glow: 0 0 20px rgba(255, 255, 255, 0.05);
+
+    /* Semantic Colors */
+    --color-success: #10B981;
+    --color-success-bg: rgba(16, 185, 129, 0.15);
+    --color-warning: #F59E0B;
+    --color-warning-bg: rgba(245, 158, 11, 0.15);
+    --color-error: #EF4444;
+    --color-error-bg: rgba(239, 68, 68, 0.15);
+    --color-info: #3B82F6;
+    --color-info-bg: rgba(59, 130, 246, 0.15);
+
+    /* Brand Colors */
+    --brand-primary: #6366F1;
+    --brand-primary-hover: #4F46E5;
+    --brand-secondary: #8B5CF6;
+    --brand-accent: #E5E7EB;
+
+    /* Chart Colors */
+    --chart-text: #FFFFFF;
+    --chart-grid: #2A3540;
+    --chart-tooltip-bg: #1F2430;
+    --chart-tooltip-text: #FFFFFF;
+
+    /* Animation */
+    --duration-fast: 0.2s;
+    --duration-normal: 0.3s;
+    --duration-slow: 0.45s;
+    --ease-smooth: cubic-bezier(0.4, 0, 0.2, 1);
+    --ease-bounce: cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+    /* Component-specific */
+    --card-bg: rgba(31, 31, 31, 0.4);
+    --input-bg: rgba(255, 255, 255, 0.05);
+    --hover-bg: rgba(255, 255, 255, 0.08);
+    --border-color: rgba(255, 255, 255, 0.1);
+}
+
+/* ============================================
+   LIGHT THEME OVERRIDES
+   ============================================ */
+
+html.light,
+body.light-theme {
+    /* Background Colors */
+    --bg-primary: #FAFAFA;
+    --bg-secondary: #F5F5F5;
+    --bg-tertiary: #EEEEEE;
+    --bg-elevated: #FFFFFF;
+    --bg-surface: #FFFFFF;
+
+    /* Text Colors - PROPER CONTRAST */
+    --text-primary: #111827;
+    --text-secondary: #374151;
+    --text-tertiary: #4B5563;
+    --text-muted: #6B7280;
+    --text-disabled: #9CA3AF;
+
+    /* Border Colors */
+    --border-primary: #E5E7EB;
+    --border-secondary: #D1D5DB;
+    --border-tertiary: rgba(0, 0, 0, 0.08);
+    --border-hover: rgba(0, 0, 0, 0.12);
+    --border-focus: rgba(99, 102, 241, 0.4);
+
+    /* Interactive States */
+    --interactive-hover: #F5F5F5;
+    --interactive-active: #EEEEEE;
+    --interactive-disabled: #F9FAFB;
+
+    /* Glassmorphism */
+    --glass-bg: rgba(255, 255, 255, 0.8);
+    --glass-bg-hover: rgba(255, 255, 255, 0.95);
+    --glass-border: rgba(0, 0, 0, 0.08);
+    --glass-blur: 20px;
+
+    /* Shadows */
+    --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.08);
+    --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.1);
+    --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.12);
+    --shadow-xl: 0 12px 40px rgba(0, 0, 0, 0.15);
+    --shadow-glow: 0 0 20px rgba(99, 102, 241, 0.1);
+
+    /* Semantic Colors - Same across themes */
+    --color-success: #059669;
+    --color-success-bg: rgba(5, 150, 105, 0.1);
+    --color-warning: #D97706;
+    --color-warning-bg: rgba(217, 119, 6, 0.1);
+    --color-error: #DC2626;
+    --color-error-bg: rgba(220, 38, 38, 0.1);
+    --color-info: #2563EB;
+    --color-info-bg: rgba(37, 99, 235, 0.1);
+
+    /* Brand Colors */
+    --brand-primary: #6366F1;
+    --brand-primary-hover: #4F46E5;
+    --brand-secondary: #8B5CF6;
+    --brand-accent: #1F2937;
+
+    /* Chart Colors */
+    --chart-text: #374151;
+    --chart-grid: #E5E7EB;
+    --chart-tooltip-bg: #FFFFFF;
+    --chart-tooltip-text: #111827;
+
+    /* Component-specific */
+    --card-bg: rgba(255, 255, 255, 0.6);
+    --input-bg: rgba(0, 0, 0, 0.03);
+    --hover-bg: rgba(0, 0, 0, 0.05);
+    --border-color: rgba(0, 0, 0, 0.1);
+}
+
+/* ============================================
+   SMOOTH THEME TRANSITIONS
+   ============================================ */
+
+.theme-transitioning,
+.theme-transitioning *,
+.theme-transitioning *::before,
+.theme-transitioning *::after {
+    transition:
+        background-color 0.3s ease,
+        border-color 0.3s ease,
+        color 0.3s ease,
+        box-shadow 0.3s ease,
+        fill 0.3s ease,
+        stroke 0.3s ease !important;
+}
+
+/* ============================================
+   ACCESSIBILITY - REDUCED MOTION
+   ============================================ */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+/* ============================================
+   UTILITY CLASSES
+   ============================================ */
+
+.bg-primary {
+    background-color: var(--bg-primary);
+}
+
+.bg-secondary {
+    background-color: var(--bg-secondary);
+}
+
+.bg-surface {
+    background-color: var(--bg-surface);
+}
+
+.text-primary {
+    color: var(--text-primary);
+}
+
+.text-secondary {
+    color: var(--text-secondary);
+}
+
+.text-muted {
+    color: var(--text-muted);
+}
+
+.border-primary {
+    border-color: var(--border-primary);
+}
+
+.border-secondary {
+    border-color: var(--border-secondary);
+}

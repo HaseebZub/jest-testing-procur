@@ -1,0 +1,11 @@
+{
+  "testId": "TC-I12",
+  "route": "POST /api/invoice-matching/compare",
+  "method": "POST",
+  "statusCode": 401,
+  "responseBody": {
+    "error": "No authentication token provided",
+    "code": "NO_TOKEN"
+  },
+  "timestamp": 1781439120356
+}

@@ -1,0 +1,11 @@
+{
+  "testId": "TC-M13-put",
+  "route": "PUT /api/admin/system-settings",
+  "method": "PUT",
+  "statusCode": 401,
+  "responseBody": {
+    "error": "No authentication token provided",
+    "code": "NO_TOKEN"
+  },
+  "timestamp": 1781439273649
+}

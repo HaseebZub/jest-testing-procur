@@ -1,0 +1,10 @@
+{
+  "testId": "TC-A02",
+  "route": "POST /api/auth/register",
+  "method": "POST",
+  "statusCode": 400,
+  "responseBody": {
+    "error": "All fields are required"
+  },
+  "timestamp": 1781440442001
+}

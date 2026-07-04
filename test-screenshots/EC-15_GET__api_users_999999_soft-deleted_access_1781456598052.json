@@ -1,0 +1,11 @@
+{
+  "testId": "EC-15",
+  "route": "GET /api/users/999999 soft-deleted access",
+  "method": "GET",
+  "statusCode": 401,
+  "responseBody": {
+    "error": "Authentication failed",
+    "code": "AUTH_FAILED"
+  },
+  "timestamp": 1781456598052
+}

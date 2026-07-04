@@ -1,0 +1,11 @@
+{
+  "testId": "TC-I05",
+  "route": "PATCH /api/invoice-matching/comparison/1/flag",
+  "method": "PATCH",
+  "statusCode": 401,
+  "responseBody": {
+    "error": "Authentication failed",
+    "code": "AUTH_FAILED"
+  },
+  "timestamp": 1781456598570
+}

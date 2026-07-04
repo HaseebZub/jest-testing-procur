@@ -1,0 +1,11 @@
+{
+  "testId": "EC-13",
+  "route": "PATCH /api/vendors/1/status boolean coercion",
+  "method": "PATCH",
+  "statusCode": 401,
+  "responseBody": {
+    "error": "Invalid token format",
+    "code": "INVALID_TOKEN_FORMAT"
+  },
+  "timestamp": 1781439272124
+}

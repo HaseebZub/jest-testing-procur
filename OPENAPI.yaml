@@ -1,0 +1,57 @@
+openapi: 3.0.3
+info:
+  title: ProcureSense AI Backend (discovered)
+  version: '1.0.0'
+  description: Auto-generated OpenAPI skeleton from static analysis. Verify and extend before production use.
+servers:
+  - url: http://localhost:5000
+paths:
+  /api/auth/register:
+    post:
+      summary: Register user
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                name: { type: string }
+                email: { type: string }
+                password: { type: string }
+                role: { type: string }
+      responses:
+        '201':
+          description: Created
+        '400':
+          description: Bad Request
+
+  /api/auth/login:
+    post:
+      summary: Login
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                email: { type: string }
+                password: { type: string }
+      responses:
+        '200': { description: OK }
+
+  /api/rfqs:
+    post:
+      summary: Create RFQ
+      security:
+        - bearerAuth: []
+      responses:
+        '201': { description: Created }
+
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT

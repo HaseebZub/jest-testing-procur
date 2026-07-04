@@ -1,0 +1,16 @@
+{
+  "testId": "TC-B20",
+  "route": "GET /api/bids/compare/1/2",
+  "method": "GET",
+  "statusCode": 403,
+  "responseBody": {
+    "error": "Access denied. Insufficient permissions.",
+    "code": "INSUFFICIENT_PERMISSIONS",
+    "requiredRoles": [
+      "procurement_officer",
+      "admin"
+    ],
+    "userRole": "vendor"
+  },
+  "timestamp": 1781439333270
+}

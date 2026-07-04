@@ -1,0 +1,8 @@
+{
+  "testId": "TC-A22",
+  "route": "GET /non-existent-route",
+  "method": "GET",
+  "statusCode": 404,
+  "responseBody": {},
+  "timestamp": 1781456599656
+}

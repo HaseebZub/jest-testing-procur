@@ -1,0 +1,10 @@
+{
+  "testId": "EC-12",
+  "route": "POST /api/auth/register null fields",
+  "method": "POST",
+  "statusCode": 400,
+  "responseBody": {
+    "error": "All fields are required"
+  },
+  "timestamp": 1781440441339
+}

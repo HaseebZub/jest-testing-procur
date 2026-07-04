@@ -1,0 +1,10 @@
+{
+  "testId": "TC-A12",
+  "route": "POST /api/auth/google",
+  "method": "POST",
+  "statusCode": 400,
+  "responseBody": {
+    "error": "Google credential is required"
+  },
+  "timestamp": 1781439735826
+}

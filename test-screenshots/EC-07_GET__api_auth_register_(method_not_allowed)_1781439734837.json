@@ -1,0 +1,8 @@
+{
+  "testId": "EC-07",
+  "route": "GET /api/auth/register (method not allowed)",
+  "method": "GET",
+  "statusCode": 404,
+  "responseBody": {},
+  "timestamp": 1781439734837
+}

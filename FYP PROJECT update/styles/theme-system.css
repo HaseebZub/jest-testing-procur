@@ -1,0 +1,918 @@
+/**
+ * Theme System CSS Variables
+ * Enterprise-grade Dark/Light Mode Support
+ * 
+ * This file defines theme-aware CSS variables and utilities
+ * for seamless Dark ↔ Light mode switching.
+ */
+
+/* ============================================
+   THEME TRANSITION (smooth switching)
+   ============================================ */
+.theme-transitioning,
+.theme-transitioning *,
+.theme-transitioning *::before,
+.theme-transitioning *::after {
+  transition: 
+    background-color 0.3s ease,
+    border-color 0.3s ease,
+    color 0.3s ease,
+    box-shadow 0.3s ease,
+    fill 0.3s ease,
+    stroke 0.3s ease !important;
+}
+
+/* ============================================
+   CSS CUSTOM PROPERTIES (Theme Variables)
+   ============================================ */
+
+:root {
+  /* Default to dark theme */
+  --theme-background: #000000;
+  --theme-background-alt: #0C0F14;
+  --theme-surface: #0C0F14;
+  --theme-surface-alt: #13171F;
+  --theme-card: #0C0F14;
+  --theme-card-alt: #1F2430;
+  --theme-text: #FFFFFF;
+  --theme-text-secondary: #A7ABB3;
+  --theme-text-muted: #6B7280;
+  --theme-border: #1F2430;
+  --theme-border-light: #2A3540;
+  --theme-accent: #E5E7EB;
+  --theme-hover: #1F2430;
+  --theme-active: #2A3540;
+  --theme-shadow: rgba(0, 0, 0, 0.5);
+  --theme-sidebar: #0C0F14;
+  --theme-sidebar-text: #FFFFFF;
+  --theme-sidebar-hover: #1F2430;
+  --theme-sidebar-active: #2A3540;
+  
+  /* Chart colors for dark mode */
+  --chart-primary: #FFFFFF;
+  --chart-secondary: #E5E7EB;
+  --chart-tertiary: #9CA3AF;
+  --chart-grid: #2A3540;
+  --chart-tooltip-bg: #1F2430;
+  --chart-tooltip-text: #FFFFFF;
+}
+
+/* Light Theme Override - Complete Color System */
+html.light,
+body.light-theme {
+  --theme-background: #FAFAFA;
+  --theme-background-alt: #F5F5F5;
+  --theme-surface: #FFFFFF;
+  --theme-surface-alt: #F5F5F5;
+  --theme-card: #FFFFFF;
+  --theme-card-alt: #F5F5F5;
+  --theme-text: #212121;
+  --theme-text-secondary: #616161;
+  --theme-text-muted: #757575;
+  --theme-border: #E0E0E0;
+  --theme-border-light: #EEEEEE;
+  --theme-accent: #424242;
+  --theme-hover: #F5F5F5;
+  --theme-active: #EEEEEE;
+  --theme-shadow: rgba(0, 0, 0, 0.08);
+  --theme-sidebar: #FFFFFF;
+  --theme-sidebar-text: #212121;
+  --theme-sidebar-hover: #F5F5F5;
+  --theme-sidebar-active: #EEEEEE;
+  
+  /* Chart colors for light mode */
+  --chart-primary: #212121;
+  --chart-secondary: #424242;
+  --chart-tertiary: #616161;
+  --chart-grid: #E0E0E0;
+  --chart-tooltip-bg: #FFFFFF;
+  --chart-tooltip-text: #212121;
+  
+  /* Override dashboard variables for light mode */
+  --bg-primary: #FAFAFA;
+  --bg-secondary: #F5F5F5;
+  --bg-tertiary: #EEEEEE;
+  --text-primary: #212121;
+  --text-secondary: #616161;
+  --text-tertiary: #9E9E9E;
+  --border-color: #E0E0E0;
+  --border-hover: #BDBDBD;
+  --glass-bg: rgba(0, 0, 0, 0.03);
+  --glass-border: rgba(0, 0, 0, 0.08);
+  --glass-border-hover: rgba(0, 0, 0, 0.15);
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.10);
+  --shadow-xl: 0 12px 32px rgba(0, 0, 0, 0.12);
+  
+  /* Procurement dashboard variables */
+  --color-black: #FAFAFA;
+  --color-dark: #F5F5F5;
+  --color-darker-grey: #EEEEEE;
+  --color-dark-grey: #E0E0E0;
+  --color-medium-grey: #BDBDBD;
+  --color-grey: #9E9E9E;
+  --color-light-grey: #757575;
+  --color-lighter-grey: #616161;
+  --color-very-light-grey: #424242;
+  --color-white: #212121;
+}
+
+/* ============================================
+   THEME UTILITY CLASSES
+   ============================================ */
+
+/* Backgrounds */
+.theme-bg {
+  background-color: var(--theme-background) !important;
+}
+
+.theme-bg-alt {
+  background-color: var(--theme-background-alt) !important;
+}
+
+.theme-surface {
+  background-color: var(--theme-surface) !important;
+}
+
+.theme-surface-alt {
+  background-color: var(--theme-surface-alt) !important;
+}
+
+.theme-card {
+  background-color: var(--theme-card) !important;
+}
+
+.theme-card-alt {
+  background-color: var(--theme-card-alt) !important;
+}
+
+/* Text Colors */
+.theme-text {
+  color: var(--theme-text) !important;
+}
+
+.theme-text-secondary {
+  color: var(--theme-text-secondary) !important;
+}
+
+.theme-text-muted {
+  color: var(--theme-text-muted) !important;
+}
+
+/* Borders */
+.theme-border {
+  border-color: var(--theme-border) !important;
+}
+
+.theme-border-light {
+  border-color: var(--theme-border-light) !important;
+}
+
+/* Hover States */
+.theme-hover:hover {
+  background-color: var(--theme-hover) !important;
+}
+
+/* Sidebar */
+.theme-sidebar {
+  background-color: var(--theme-sidebar) !important;
+}
+
+.theme-sidebar-text {
+  color: var(--theme-sidebar-text) !important;
+}
+
+/* ============================================
+   LIGHT THEME - COMPONENT OVERRIDES
+   ============================================ */
+
+/* Light theme body */
+body.light-theme {
+  background-color: #FAFAFA !important;
+  color: #212121 !important;
+  color-scheme: light !important;
+}
+
+body.light-theme #root {
+  background-color: #FAFAFA !important;
+}
+
+/* Remove dark pseudo-elements in light mode */
+body.light-theme::before,
+body.light-theme::after {
+  opacity: 0 !important;
+}
+
+/* Sidebar Light Mode */
+body.light-theme .modern-sidebar,
+body.light-theme .modern-vendor-sidebar {
+  background: linear-gradient(180deg, #FFFFFF 0%, #F5F5F5 100%) !important;
+  border-right: 1px solid #E0E0E0 !important;
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.05) !important;
+}
+
+body.light-theme .modern-sidebar .nav-icon,
+body.light-theme .modern-vendor-sidebar .vendor-nav-icon {
+  color: #616161 !important;
+}
+
+body.light-theme .modern-sidebar .modern-nav-item:hover,
+body.light-theme .modern-vendor-sidebar .modern-vendor-nav-item:hover {
+  background: #F5F5F5 !important;
+}
+
+body.light-theme .modern-sidebar .modern-nav-item.active,
+body.light-theme .modern-vendor-sidebar .modern-vendor-nav-item.active {
+  background: #EEEEEE !important;
+}
+
+body.light-theme .modern-sidebar .modern-nav-item.active .nav-icon,
+body.light-theme .modern-vendor-sidebar .modern-vendor-nav-item.active .vendor-nav-icon {
+  color: #212121 !important;
+}
+
+body.light-theme .modern-sidebar .nav-label-text,
+body.light-theme .modern-vendor-sidebar .vendor-nav-label-text,
+body.light-theme .modern-sidebar .logo-text,
+body.light-theme .modern-vendor-sidebar .vendor-logo-text {
+  color: #212121 !important;
+}
+
+body.light-theme .modern-sidebar .logo-icon-wrapper,
+body.light-theme .modern-vendor-sidebar .vendor-logo-icon-wrapper {
+  background: #F5F5F5 !important;
+  color: #212121 !important;
+}
+
+/* Cards Light Mode */
+body.light-theme .kpi-card,
+body.light-theme .metric-card,
+body.light-theme .stat-card,
+body.light-theme .glass-card,
+body.light-theme .procurement-card,
+body.light-theme .vendor-card,
+body.light-theme .dashboard-card,
+body.light-theme .module-card {
+  background: #FFFFFF !important;
+  border: 1px solid #E0E0E0 !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08) !important;
+}
+
+body.light-theme .kpi-card:hover,
+body.light-theme .metric-card:hover,
+body.light-theme .stat-card:hover,
+body.light-theme .dashboard-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Tables Light Mode */
+body.light-theme table,
+body.light-theme .data-table,
+body.light-theme .rfq-table,
+body.light-theme .invoice-table,
+body.light-theme .procurement-table {
+  background: #FFFFFF !important;
+  border: 1px solid #E0E0E0 !important;
+}
+
+body.light-theme th,
+body.light-theme .table-header {
+  background: #F5F5F5 !important;
+  color: #424242 !important;
+  border-bottom: 1px solid #E0E0E0 !important;
+}
+
+body.light-theme td,
+body.light-theme tr {
+  border-bottom: 1px solid #EEEEEE !important;
+  color: #212121 !important;
+}
+
+body.light-theme tbody tr:hover,
+body.light-theme .table-row:hover {
+  background: #FAFAFA !important;
+}
+
+/* Top Bar Light Mode */
+body.light-theme .procurement-topbar,
+body.light-theme .vendor-topbar {
+  background: #FFFFFF !important;
+  border-bottom: 1px solid #E0E0E0 !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05) !important;
+}
+
+body.light-theme .page-title,
+body.light-theme .vendor-page-title {
+  color: #212121 !important;
+}
+
+body.light-theme .topbar-user-info,
+body.light-theme .vendor-topbar-user-info {
+  color: #616161 !important;
+}
+
+/* Main Content Area Light Mode */
+body.light-theme .modern-procurement-main,
+body.light-theme .modern-vendor-main {
+  background: #FAFAFA !important;
+}
+
+body.light-theme .module-content-wrapper {
+  background: transparent !important;
+}
+
+/* Input Fields Light Mode */
+body.light-theme input,
+body.light-theme select,
+body.light-theme textarea {
+  background: #FFFFFF !important;
+  border: 1px solid #E0E0E0 !important;
+  color: #212121 !important;
+}
+
+body.light-theme input::placeholder,
+body.light-theme textarea::placeholder {
+  color: #9CA3AF !important;
+}
+
+body.light-theme input:focus,
+body.light-theme select:focus,
+body.light-theme textarea:focus {
+  border-color: #424242 !important;
+  box-shadow: 0 0 0 2px rgba(66, 66, 66, 0.1) !important;
+}
+
+/* Buttons Light Mode */
+body.light-theme .btn-primary,
+body.light-theme .primary-button {
+  background: #212121 !important;
+  color: #FFFFFF !important;
+}
+
+body.light-theme .btn-primary:hover,
+body.light-theme .primary-button:hover {
+  background: #424242 !important;
+}
+
+body.light-theme .btn-secondary,
+body.light-theme .secondary-button {
+  background: #F5F5F5 !important;
+  border: 1px solid #E0E0E0 !important;
+  color: #212121 !important;
+}
+
+body.light-theme .btn-secondary:hover,
+body.light-theme .secondary-button:hover {
+  background: #EEEEEE !important;
+}
+
+/* Modals Light Mode */
+body.light-theme .modal-overlay {
+  background: rgba(0, 0, 0, 0.3) !important;
+}
+
+body.light-theme .modal,
+body.light-theme .modal-content,
+body.light-theme .dialog {
+  background: #FFFFFF !important;
+  border: 1px solid #E0E0E0 !important;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15) !important;
+}
+
+body.light-theme .modal-header {
+  border-bottom: 1px solid #E0E0E0 !important;
+}
+
+body.light-theme .modal-footer {
+  border-top: 1px solid #E0E0E0 !important;
+}
+
+/* Charts Light Mode */
+body.light-theme .recharts-cartesian-grid-horizontal line,
+body.light-theme .recharts-cartesian-grid-vertical line {
+  stroke: #E0E0E0 !important;
+}
+
+body.light-theme .recharts-tooltip-wrapper .recharts-default-tooltip {
+  background: #FFFFFF !important;
+  border: 1px solid #E0E0E0 !important;
+}
+
+body.light-theme .recharts-legend-item-text {
+  color: #424242 !important;
+}
+
+body.light-theme .recharts-text {
+  fill: #616161 !important;
+}
+
+/* Dropdowns Light Mode */
+body.light-theme .dropdown,
+body.light-theme .dropdown-menu,
+body.light-theme .popover {
+  background: #FFFFFF !important;
+  border: 1px solid #E0E0E0 !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1) !important;
+}
+
+body.light-theme .dropdown-item:hover {
+  background: #F5F5F5 !important;
+}
+
+/* Tabs Light Mode */
+body.light-theme .tab,
+body.light-theme .tab-button {
+  color: #616161 !important;
+}
+
+body.light-theme .tab.active,
+body.light-theme .tab-button.active {
+  color: #212121 !important;
+  border-color: #212121 !important;
+}
+
+/* Badges Light Mode */
+body.light-theme .badge,
+body.light-theme .status-badge {
+  background: #F5F5F5 !important;
+  border: 1px solid #E0E0E0 !important;
+  color: #424242 !important;
+}
+
+/* Scrollbar Light Mode */
+body.light-theme ::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+body.light-theme ::-webkit-scrollbar-track {
+  background: #F5F5F5;
+}
+
+body.light-theme ::-webkit-scrollbar-thumb {
+  background: #BDBDBD;
+  border-radius: 4px;
+}
+
+body.light-theme ::-webkit-scrollbar-thumb:hover {
+  background: #9E9E9E;
+}
+
+/* Toast/Notifications Light Mode */
+body.light-theme .toast,
+body.light-theme .notification {
+  background: #FFFFFF !important;
+  border: 1px solid #E0E0E0 !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1) !important;
+  color: #212121 !important;
+}
+
+/* KPI Values Light Mode */
+body.light-theme .kpi-value,
+body.light-theme .metric-value,
+body.light-theme .stat-value {
+  color: #212121 !important;
+}
+
+body.light-theme .kpi-label,
+body.light-theme .metric-label,
+body.light-theme .stat-label {
+  color: #616161 !important;
+}
+
+/* Progress Bars Light Mode */
+body.light-theme .progress,
+body.light-theme .progress-bar-container {
+  background: #EEEEEE !important;
+}
+
+body.light-theme .progress-bar,
+body.light-theme .progress-fill {
+  background: #424242 !important;
+}
+
+/* Search Input Light Mode */
+body.light-theme .search-input,
+body.light-theme .search-box {
+  background: #F5F5F5 !important;
+  border: 1px solid #E0E0E0 !important;
+}
+
+body.light-theme .search-input:focus,
+body.light-theme .search-box:focus {
+  background: #FFFFFF !important;
+  border-color: #424242 !important;
+}
+
+/* Footer Section Light Mode */
+body.light-theme .modern-sidebar-footer,
+body.light-theme .modern-vendor-sidebar-footer {
+  border-top: 1px solid #E0E0E0 !important;
+}
+
+body.light-theme .footer-btn,
+body.light-theme .vendor-footer-btn {
+  color: #616161 !important;
+}
+
+body.light-theme .footer-btn:hover,
+body.light-theme .vendor-footer-btn:hover {
+  background: #F5F5F5 !important;
+}
+
+body.light-theme .logout-btn,
+body.light-theme .vendor-logout-btn {
+  color: #ef4444 !important;
+}
+
+/* Gradient Text Light Mode */
+body.light-theme .gradient-text {
+  background: linear-gradient(to right, #212121, #616161) !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  background-clip: text !important;
+}
+
+/* Empty State Light Mode */
+body.light-theme .empty-state,
+body.light-theme .no-data {
+  color: #757575 !important;
+}
+
+/* Dividers Light Mode */
+body.light-theme hr,
+body.light-theme .divider {
+  border-color: #E0E0E0 !important;
+}
+
+/* Links Light Mode */
+body.light-theme a:not(.btn) {
+  color: #1976D2 !important;
+}
+
+body.light-theme a:not(.btn):hover {
+  color: #1565C0 !important;
+}
+
+/* Alerts Light Mode */
+body.light-theme .alert {
+  border: 1px solid #E0E0E0 !important;
+}
+
+body.light-theme .alert-info {
+  background: #E3F2FD !important;
+  color: #1565C0 !important;
+}
+
+body.light-theme .alert-success {
+  background: #E8F5E9 !important;
+  color: #2E7D32 !important;
+}
+
+body.light-theme .alert-warning {
+  background: #FFF8E1 !important;
+  color: #F57F17 !important;
+}
+
+body.light-theme .alert-error,
+body.light-theme .alert-danger {
+  background: #FFEBEE !important;
+  color: #C62828 !important;
+}
+
+/* ============================================
+   PREVENT COLOR-SCHEME ISSUES
+   ============================================ */
+
+body.light-theme * {
+  color-scheme: light !important;
+}
+
+body.dark-theme * {
+  color-scheme: dark !important;
+}
+
+/* ============================================
+   DASHBOARD CARD GRID - LIGHT MODE
+   ============================================ */
+
+/* Dashboard Card Base */
+body.light-theme .dashboard-card {
+  background: #FFFFFF !important;
+  border: 1px solid #E0E0E0 !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06) !important;
+}
+
+body.light-theme .dashboard-card:hover {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1) !important;
+  border-color: #BDBDBD !important;
+}
+
+/* KPI Card Specific */
+body.light-theme .kpi-header {
+  color: #212121 !important;
+}
+
+body.light-theme .kpi-icon-wrapper {
+  background: #F5F5F5 !important;
+  color: #424242 !important;
+}
+
+body.light-theme .dashboard-card:hover .kpi-icon-wrapper {
+  background: #EEEEEE !important;
+}
+
+body.light-theme .kpi-trend {
+  background: #F5F5F5 !important;
+}
+
+body.light-theme .kpi-trend.positive {
+  color: #10b981 !important;
+  background: rgba(16, 185, 129, 0.1) !important;
+}
+
+body.light-theme .kpi-trend.negative {
+  color: #ef4444 !important;
+  background: rgba(239, 68, 68, 0.1) !important;
+}
+
+body.light-theme .kpi-value {
+  color: #212121 !important;
+}
+
+body.light-theme .kpi-label {
+  color: #616161 !important;
+}
+
+/* Widget Card */
+body.light-theme .widget-header {
+  color: #212121 !important;
+}
+
+body.light-theme .widget-title {
+  color: #212121 !important;
+}
+
+body.light-theme .widget-subtitle {
+  color: #616161 !important;
+}
+
+/* Quick Actions */
+body.light-theme .quick-actions-row {
+  background: #FFFFFF !important;
+  border: 1px solid #E0E0E0 !important;
+}
+
+body.light-theme .quick-action-btn {
+  background: #F5F5F5 !important;
+  border: 1px solid #E0E0E0 !important;
+  color: #212121 !important;
+}
+
+body.light-theme .quick-action-btn:hover {
+  background: #EEEEEE !important;
+  border-color: #BDBDBD !important;
+}
+
+/* Card Variants */
+body.light-theme .card-black-contrast,
+body.light-theme .card-white-contrast {
+  background: #FFFFFF !important;
+  border: 1px solid #E0E0E0 !important;
+}
+
+body.light-theme .card-black-contrast .kpi-icon-wrapper {
+  background: #F5F5F5 !important;
+  color: #424242 !important;
+}
+
+body.light-theme .card-black-contrast .kpi-value {
+  color: #212121 !important;
+}
+
+body.light-theme .card-black-contrast .kpi-label {
+  color: #616161 !important;
+}
+
+/* Dashboard Layout Columns */
+body.light-theme .dashboard-left-column,
+body.light-theme .dashboard-middle-section,
+body.light-theme .dashboard-right-column {
+  background: transparent !important;
+}
+
+/* Chart Containers */
+body.light-theme .chart-container,
+body.light-theme .chart-wrapper {
+  background: #FFFFFF !important;
+  border: 1px solid #E0E0E0 !important;
+}
+
+/* AI Insights Section */
+body.light-theme .ai-insights-section,
+body.light-theme .insights-card {
+  background: #FFFFFF !important;
+  border: 1px solid #E0E0E0 !important;
+}
+
+body.light-theme .insight-item {
+  background: #F5F5F5 !important;
+  border: 1px solid #EEEEEE !important;
+}
+
+body.light-theme .insight-title {
+  color: #212121 !important;
+}
+
+body.light-theme .insight-description {
+  color: #616161 !important;
+}
+
+/* Risk Matrix */
+body.light-theme .risk-matrix-container {
+  background: #FFFFFF !important;
+  border: 1px solid #E0E0E0 !important;
+}
+
+/* Heatmap */
+body.light-theme .heatmap-container {
+  background: #FFFFFF !important;
+  border: 1px solid #E0E0E0 !important;
+}
+
+/* Module Sections */
+body.light-theme .module-section,
+body.light-theme .dashboard-section {
+  background: #FFFFFF !important;
+  border: 1px solid #E0E0E0 !important;
+  border-radius: 16px;
+}
+
+body.light-theme .section-title,
+body.light-theme .module-title {
+  color: #212121 !important;
+}
+
+body.light-theme .section-subtitle,
+body.light-theme .module-subtitle {
+  color: #616161 !important;
+}
+
+/* Filter Buttons */
+body.light-theme .filter-btn,
+body.light-theme .filter-button {
+  background: #F5F5F5 !important;
+  border: 1px solid #E0E0E0 !important;
+  color: #424242 !important;
+}
+
+body.light-theme .filter-btn:hover,
+body.light-theme .filter-button:hover {
+  background: #EEEEEE !important;
+}
+
+body.light-theme .filter-btn.active,
+body.light-theme .filter-button.active {
+  background: #212121 !important;
+  color: #FFFFFF !important;
+  border-color: #212121 !important;
+}
+
+/* Top Bar User Info */
+body.light-theme .topbar-user-info {
+  background: #F5F5F5 !important;
+  border: 1px solid #E0E0E0 !important;
+}
+
+body.light-theme .user-label {
+  color: #757575 !important;
+}
+
+body.light-theme .user-id {
+  color: #212121 !important;
+}
+
+/* Profile Avatar */
+body.light-theme .profile-avatar,
+body.light-theme .vendor-profile-avatar {
+  background: #F5F5F5 !important;
+  color: #424242 !important;
+  border: 1px solid #E0E0E0 !important;
+}
+
+/* Icon Badges */
+body.light-theme .icon-badge,
+body.light-theme .vendor-icon-badge {
+  background: #ef4444 !important;
+  color: #FFFFFF !important;
+}
+
+/* Module Content */
+body.light-theme .module-content,
+body.light-theme .dashboard-content {
+  background: transparent !important;
+}
+
+/* Vendor Analytics Specific */
+body.light-theme .analytics-card {
+  background: #FFFFFF !important;
+  border: 1px solid #E0E0E0 !important;
+}
+
+body.light-theme .analytics-icon-wrapper {
+  background: #F5F5F5 !important;
+}
+
+body.light-theme .analytics-value {
+  color: #212121 !important;
+}
+
+body.light-theme .analytics-label {
+  color: #616161 !important;
+}
+
+/* Add Vendor Button */
+body.light-theme .add-vendor-btn,
+body.light-theme [class*="add-"] {
+  background: #212121 !important;
+  color: #FFFFFF !important;
+}
+
+body.light-theme .add-vendor-btn:hover {
+  background: #424242 !important;
+}
+
+/* Search Bar */
+body.light-theme .search-container,
+body.light-theme .search-bar {
+  background: #F5F5F5 !important;
+  border: 1px solid #E0E0E0 !important;
+}
+
+body.light-theme .search-container:focus-within,
+body.light-theme .search-bar:focus-within {
+  background: #FFFFFF !important;
+  border-color: #424242 !important;
+}
+
+/* Export/Filter Actions */
+body.light-theme .action-btn,
+body.light-theme .export-btn {
+  color: #424242 !important;
+}
+
+body.light-theme .action-btn:hover,
+body.light-theme .export-btn:hover {
+  color: #212121 !important;
+  background: #F5F5F5 !important;
+}
+
+/* Empty State */
+body.light-theme .empty-state-icon {
+  color: #BDBDBD !important;
+}
+
+body.light-theme .empty-state-title {
+  color: #212121 !important;
+}
+
+body.light-theme .empty-state-description {
+  color: #757575 !important;
+}
+
+/* Glassmorphic Cards */
+body.light-theme [class*="glass"],
+body.light-theme .glass-card {
+  background: rgba(255, 255, 255, 0.9) !important;
+  border: 1px solid #E0E0E0 !important;
+  backdrop-filter: blur(10px) !important;
+}
+
+/* All Text in Light Mode */
+body.light-theme h1,
+body.light-theme h2,
+body.light-theme h3,
+body.light-theme h4,
+body.light-theme h5,
+body.light-theme h6 {
+  color: #212121 !important;
+}
+
+body.light-theme p {
+  color: #424242 !important;
+}
+
+body.light-theme span:not([class*="badge"]):not([class*="tag"]):not([class*="status"]) {
+  color: inherit;
+}
+
+/* SVG Icons in Light Mode */
+body.light-theme svg:not([class*="chart"]):not([fill]) {
+  color: inherit;
+}
+
+/* Fix specific lucide icons */
+body.light-theme .lucide {
+  color: inherit;
+}

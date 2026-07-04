@@ -1,0 +1,11 @@
+{
+  "testId": "EC-11",
+  "route": "GET /api/users pagination check",
+  "method": "GET",
+  "statusCode": 401,
+  "responseBody": {
+    "error": "Authentication failed",
+    "code": "AUTH_FAILED"
+  },
+  "timestamp": 1781440441326
+}

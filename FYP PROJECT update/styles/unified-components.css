@@ -1,0 +1,366 @@
+/* ===== UNIFIED COMPONENT SYSTEM ===== */
+/* Standardized card components with consistent styling */
+
+/* ============================================
+   BASE CARD COMPONENT
+   ============================================ */
+
+.card-base,
+.glass-card,
+.kpi-card,
+.dashboard-card,
+.metric-card,
+.stat-card {
+    padding: 24px;
+    border-radius: 16px;
+    transition: all var(--duration-normal) var(--ease-smooth);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Dark Theme Cards */
+body.dark-theme .card-base,
+body.dark-theme .glass-card,
+body.dark-theme .kpi-card,
+body.dark-theme .dashboard-card {
+    background: var(--glass-bg);
+    backdrop-filter: blur(var(--glass-blur));
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--shadow-md);
+}
+
+body.dark-theme .card-base:hover,
+body.dark-theme .glass-card:hover,
+body.dark-theme .kpi-card:hover,
+body.dark-theme .dashboard-card:hover {
+    background: var(--glass-bg-hover);
+    border-color: var(--border-hover);
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-lg), var(--shadow-glow);
+}
+
+/* Light Theme Cards */
+body.light-theme .card-base,
+body.light-theme .glass-card,
+body.light-theme .kpi-card,
+body.light-theme .dashboard-card {
+    background: var(--bg-elevated);
+    border: 1px solid var(--border-primary);
+    box-shadow: var(--shadow-sm);
+}
+
+body.light-theme .card-base:hover,
+body.light-theme .glass-card:hover,
+body.light-theme .kpi-card:hover,
+body.light-theme .dashboard-card:hover {
+    border-color: var(--border-secondary);
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+}
+
+/* ============================================
+   SHIMMER EFFECT (Consistent across themes)
+   ============================================ */
+
+.card-base::before,
+.glass-card::before,
+.kpi-card::before,
+.dashboard-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, var(--glass-border), transparent);
+    transition: 0.5s;
+    pointer-events: none;
+}
+
+.card-base:hover::before,
+.glass-card:hover::before,
+.kpi-card:hover::before,
+.dashboard-card:hover::before {
+    left: 100%;
+}
+
+/* ============================================
+   TABLE COMPONENTS - ENHANCED
+   ============================================ */
+
+table,
+.data-table,
+.procurement-table {
+    width: 100%;
+    border-collapse: collapse;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* Table Headers - Sticky */
+thead,
+.table-header-row {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+/* Dark Theme Tables */
+body.dark-theme th,
+body.dark-theme .table-header {
+    background: var(--bg-elevated);
+    color: var(--text-primary);
+    font-weight: 700;
+    padding: 16px;
+    text-align: left;
+    border-bottom: 2px solid var(--border-secondary);
+}
+
+body.dark-theme td,
+body.dark-theme .table-cell {
+    padding: 14px 16px;
+    color: var(--text-secondary);
+    border-bottom: 1px solid var(--border-primary);
+}
+
+body.dark-theme tbody tr:hover,
+body.dark-theme .table-row:hover {
+    background: var(--interactive-hover);
+}
+
+/* Light Theme Tables */
+body.light-theme th,
+body.light-theme .table-header {
+    background: var(--bg-tertiary);
+    color: var(--text-primary);
+    font-weight: 700;
+    padding: 16px;
+    text-align: left;
+    border-bottom: 2px solid var(--border-secondary);
+}
+
+body.light-theme td,
+body.light-theme .table-cell {
+    padding: 14px 16px;
+    color: var(--text-secondary);
+    border-bottom: 1px solid var(--border-primary);
+}
+
+body.light-theme tbody tr:hover,
+body.light-theme .table-row:hover {
+    background: var(--interactive-hover);
+}
+
+/* ============================================
+   BUTTON STATES - COMPLETE
+   ============================================ */
+
+.btn-primary,
+.btn-secondary,
+button {
+    transition: all var(--duration-normal) var(--ease-smooth);
+    cursor: pointer;
+    border-radius: 8px;
+    font-weight: 600;
+    padding: 10px 20px;
+    border: none;
+    outline: none;
+}
+
+/* Primary Button */
+.btn-primary {
+    background: var(--brand-primary);
+    color: white;
+}
+
+.btn-primary:hover:not(:disabled) {
+    background: var(--brand-primary-hover);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+.btn-primary:active:not(:disabled) {
+    transform: translateY(0);
+}
+
+.btn-primary:disabled {
+    background: var(--interactive-disabled);
+    color: var(--text-disabled);
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+/* Secondary Button */
+.btn-secondary {
+    background: transparent;
+    border: 1px solid var(--border-primary);
+    color: var(--text-primary);
+}
+
+.btn-secondary:hover:not(:disabled) {
+    background: var(--interactive-hover);
+    border-color: var(--border-hover);
+}
+
+.btn-secondary:disabled {
+    background: var(--interactive-disabled);
+    color: var(--text-disabled);
+    border-color: var(--border-primary);
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+/* ============================================
+   FOCUS STATES - ACCESSIBILITY
+   ============================================ */
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+a:focus-visible {
+    outline: 2px solid var(--border-focus);
+    outline-offset: 2px;
+}
+
+/* ============================================
+   LOADING STATES
+   ============================================ */
+
+.loading-skeleton {
+    background: linear-gradient(90deg,
+            var(--bg-secondary) 25%,
+            var(--bg-tertiary) 50%,
+            var(--bg-secondary) 75%);
+    background-size: 200% 100%;
+    animation: loading 1.5s infinite;
+    border-radius: 8px;
+}
+
+@keyframes loading {
+    0% {
+        background-position: 200% 0;
+    }
+
+    100% {
+        background-position: -200% 0;
+    }
+}
+
+.spinner {
+    border: 3px solid var(--border-primary);
+    border-top: 3px solid var(--brand-primary);
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+/* ============================================
+   MODAL IMPROVEMENTS
+   ============================================ */
+
+.modal-overlay {
+    background: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(4px);
+}
+
+.modal,
+.modal-content {
+    background: var(--bg-elevated);
+    border: 1px solid var(--border-primary);
+    border-radius: 16px;
+    box-shadow: var(--shadow-xl);
+    padding: 24px;
+}
+
+.modal-close-button {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    background: var(--interactive-hover);
+    border: 1px solid var(--border-primary);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all var(--duration-fast) var(--ease-smooth);
+}
+
+.modal-close-button:hover {
+    background: var(--interactive-active);
+    transform: scale(1.1);
+}
+
+/* ============================================
+   ERROR STATES
+   ============================================ */
+
+.error-state,
+.input-error {
+    border-color: var(--color-error);
+}
+
+.error-message {
+    color: var(--color-error);
+    font-size: 14px;
+    margin-top: 4px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.error-icon {
+    width: 16px;
+    height: 16px;
+}
+
+/* ============================================
+   SUCCESS STATES
+   ============================================ */
+
+.success-state {
+    border-color: var(--color-success);
+}
+
+.success-message {
+    color: var(--color-success);
+    font-size: 14px;
+    margin-top: 4px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+/* ============================================
+   ARIA & ACCESSIBILITY
+   ============================================ */
+
+[aria-hidden="true"] {
+    display: none;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border-width: 0;
+}

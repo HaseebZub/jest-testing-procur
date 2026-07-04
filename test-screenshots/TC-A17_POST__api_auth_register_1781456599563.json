@@ -1,0 +1,10 @@
+{
+  "testId": "TC-A17",
+  "route": "POST /api/auth/register",
+  "method": "POST",
+  "statusCode": 500,
+  "responseBody": {
+    "error": "Cannot destructure property 'name' of 'req.body' as it is undefined."
+  },
+  "timestamp": 1781456599563
+}

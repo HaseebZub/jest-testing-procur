@@ -1,0 +1,102 @@
+/* ===== RESPONSIVE DESIGN ===== */
+
+@media (max-width: 1024px) {
+    .kpi-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .procurement-dashboard {
+        flex-direction: column;
+    }
+
+    .modern-sidebar {
+        width: 100%;
+        height: auto;
+        flex-direction: row;
+        padding: 12px;
+        position: fixed;
+        bottom: 0;
+        top: auto;
+        z-index: 1000;
+        border-right: none;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        background: rgba(0, 0, 0, 0.95);
+    }
+
+    .modern-sidebar.collapsed {
+        width: 100%;
+    }
+
+    .modern-sidebar-nav {
+        flex-direction: row;
+        justify-content: space-around;
+        width: 100%;
+        overflow-x: auto;
+    }
+
+    .nav-item-wrapper {
+        margin-bottom: 0;
+        margin-right: 8px;
+    }
+
+    .modern-sidebar-footer,
+    .logo-text-wrapper,
+    .sidebar-logo-modern {
+        display: none;
+    }
+
+    .modern-procurement-main {
+        margin-left: 0 !important;
+        width: 100%;
+        padding-bottom: 80px;
+        /* Space for bottom nav */
+    }
+
+    .kpi-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .procurement-topbar {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+}
+
+/* ===== LOADING SKELETON ===== */
+
+.skeleton {
+    background: linear-gradient(90deg, rgba(255, 255, 255, 0.05) 25%, rgba(255, 255, 255, 0.1) 50%, rgba(255, 255, 255, 0.05) 75%);
+    background-size: 200% 100%;
+    animation: skeletonLoading 1.5s infinite;
+    border-radius: 8px;
+}
+
+@keyframes skeletonLoading {
+    0% {
+        background-position: 200% 0;
+    }
+
+    100% {
+        background-position: -200% 0;
+    }
+}
+
+/* ===== UTILITIES ===== */
+
+.text-gradient {
+    background: linear-gradient(135deg, #fff 0%, #a5a5a5 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+    display: none;
+}
+
+.scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}

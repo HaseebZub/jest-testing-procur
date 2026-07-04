@@ -1,0 +1,11 @@
+{
+  "testId": "EC-14",
+  "route": "POST /api/vendor-invoices/submit empty file",
+  "method": "POST",
+  "statusCode": 401,
+  "responseBody": {
+    "error": "Invalid token format",
+    "code": "INVALID_TOKEN_FORMAT"
+  },
+  "timestamp": 1781439335912
+}

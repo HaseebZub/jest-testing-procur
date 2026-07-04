@@ -1,0 +1,10 @@
+{
+  "testId": "TC-B13",
+  "route": "GET /api/bids/rfq/999999/evaluate",
+  "method": "GET",
+  "statusCode": 404,
+  "responseBody": {
+    "error": "RFQ not found"
+  },
+  "timestamp": 1781439332963
+}

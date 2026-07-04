@@ -1,0 +1,10 @@
+{
+  "testId": "TC-A01",
+  "route": "POST /api/auth/register",
+  "method": "POST",
+  "statusCode": 400,
+  "responseBody": {
+    "error": "This email is already registered. Please login instead."
+  },
+  "timestamp": 1781439116630
+}

@@ -1,0 +1,10 @@
+{
+  "testId": "TC-B15",
+  "route": "GET /api/bids/abc/history",
+  "method": "GET",
+  "statusCode": 500,
+  "responseBody": {
+    "error": "invalid input syntax for type integer: \"abc\""
+  },
+  "timestamp": 1781439332993
+}

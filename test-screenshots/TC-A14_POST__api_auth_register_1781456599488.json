@@ -1,0 +1,10 @@
+{
+  "testId": "TC-A14",
+  "route": "POST /api/auth/register",
+  "method": "POST",
+  "statusCode": 400,
+  "responseBody": {
+    "error": "Company name is required for vendors"
+  },
+  "timestamp": 1781456599488
+}

@@ -1,0 +1,172 @@
+/* ===== LIGHT MODE TEXT & COMPONENT FIXES ===== */
+/* All fixes use semantic variables from theme-variables.css */
+/* NO !important overrides - proper cascade */
+
+/* ============================================
+   TEXT COLORS - WCAG COMPLIANT
+   ============================================ */
+
+body.light-theme p,
+body.light-theme .description,
+body.light-theme .subtitle {
+    color: var(--text-secondary);
+    font-weight: 500;
+}
+
+body.light-theme .text-gray-400,
+body.light-theme .text-gray-500,
+body.light-theme .text-slate-300,
+body.light-theme .text-slate-400 {
+    color: var(--text-tertiary);
+}
+
+body.light-theme .text-xs,
+body.light-theme .text-sm,
+body.light-theme small {
+    color: var(--text-tertiary);
+    font-weight: 500;
+}
+
+/* ============================================
+   CHART TEXT - PROPER CONTRAST
+   ============================================ */
+
+body.light-theme .recharts-text,
+body.light-theme .recharts-cartesian-axis-tick-value {
+    fill: var(--chart-text);
+    font-weight: 600;
+}
+
+body.light-theme .recharts-legend-item-text {
+    color: var(--chart-text);
+    font-weight: 600;
+}
+
+body.light-theme .recharts-tooltip-wrapper,
+body.light-theme .recharts-default-tooltip {
+    color: var(--chart-tooltip-text);
+    background: var(--chart-tooltip-bg);
+}
+
+body.light-theme .recharts-cartesian-grid-horizontal line,
+body.light-theme .recharts-cartesian-grid-vertical line {
+    stroke: var(--chart-grid);
+}
+
+/* ============================================
+   TABLE TEXT - ENHANCED CONTRAST
+   ============================================ */
+
+body.light-theme table td,
+body.light-theme table th {
+    color: var(--text-primary);
+    font-weight: 600;
+}
+
+body.light-theme th,
+body.light-theme .table-header {
+    background: var(--bg-tertiary);
+    color: var(--text-primary);
+    font-weight: 700;
+}
+
+/* ============================================
+   HEADINGS - MAXIMUM CONTRAST
+   ============================================ */
+
+body.light-theme h1,
+body.light-theme h2,
+body.light-theme h3,
+body.light-theme h4,
+body.light-theme h5,
+body.light-theme h6 {
+    color: var(--text-primary);
+    font-weight: 800;
+}
+
+body.light-theme .card-title,
+body.light-theme .card-header,
+body.light-theme .widget-title {
+    color: var(--text-primary);
+    font-weight: 800;
+}
+
+/* ============================================
+   METRICS & VALUES
+   ============================================ */
+
+body.light-theme .metric-value,
+body.light-theme .stat-number,
+body.light-theme .count,
+body.light-theme .kpi-value {
+    color: var(--text-primary);
+    font-weight: 900;
+}
+
+body.light-theme .metric-label,
+body.light-theme .stat-label,
+body.light-theme .kpi-label {
+    color: var(--text-secondary);
+    font-weight: 600;
+}
+
+/* ============================================
+   FORM INPUTS - WCAG COMPLIANT
+   ============================================ */
+
+body.light-theme input::placeholder,
+body.light-theme textarea::placeholder,
+body.light-theme select::placeholder {
+    color: var(--text-muted);
+    opacity: 1;
+}
+
+body.light-theme input:disabled,
+body.light-theme textarea:disabled,
+body.light-theme select:disabled,
+body.light-theme button:disabled {
+    background: var(--interactive-disabled);
+    color: var(--text-disabled);
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+/* ============================================
+   STATUS & BADGES
+   ============================================ */
+
+body.light-theme .status-text,
+body.light-theme .badge-text {
+    color: var(--text-primary);
+    font-weight: 700;
+}
+
+/* ============================================
+   ALERTS & NOTIFICATIONS
+   ============================================ */
+
+body.light-theme .alert-text,
+body.light-theme .notification-text {
+    color: var(--text-primary);
+    font-weight: 600;
+}
+
+/* ============================================
+   LISTS & NAVIGATION
+   ============================================ */
+
+body.light-theme li,
+body.light-theme ul,
+body.light-theme ol {
+    color: var(--text-secondary);
+}
+
+/* ============================================
+   TIMELINE & HISTORY
+   ============================================ */
+
+body.light-theme .timeline-text,
+body.light-theme .history-item {
+    color: var(--text-secondary);
+    font-weight: 500;
+}

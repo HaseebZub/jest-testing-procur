@@ -1,0 +1,330 @@
+/* ===== ACCESSIBILITY ENHANCEMENTS ===== */
+
+/* ============================================
+   ARIA LABELS & SCREEN READER SUPPORT
+   ============================================ */
+
+/* Screen reader only content */
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border-width: 0;
+}
+
+/* Skip to main content link */
+.skip-to-main {
+    position: absolute;
+    top: -40px;
+    left: 0;
+    background: var(--brand-primary);
+    color: white;
+    padding: 8px 16px;
+    text-decoration: none;
+    border-radius: 0 0 4px 0;
+    z-index: 10000;
+}
+
+.skip-to-main:focus {
+    top: 0;
+}
+
+/* ============================================
+   FOCUS INDICATORS - ENHANCED
+   ============================================ */
+
+/* High contrast focus ring */
+*:focus-visible {
+    outline: 2px solid var(--brand-primary);
+    outline-offset: 2px;
+    border-radius: 4px;
+}
+
+/* Button focus */
+button:focus-visible,
+.btn-primary:focus-visible,
+.btn-secondary:focus-visible {
+    outline: 3px solid var(--brand-primary);
+    outline-offset: 2px;
+}
+
+/* Input focus */
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 2px solid var(--brand-primary);
+    outline-offset: 0;
+    border-color: var(--brand-primary);
+}
+
+/* Link focus */
+a:focus-visible {
+    outline: 2px solid var(--brand-primary);
+    outline-offset: 2px;
+    text-decoration: underline;
+}
+
+/* ============================================
+   TOUCH TARGETS - MINIMUM 44x44px
+   ============================================ */
+
+/* Ensure all interactive elements meet minimum size */
+button,
+a,
+input[type="button"],
+input[type="submit"],
+input[type="reset"],
+.clickable {
+    min-height: 44px;
+    min-width: 44px;
+}
+
+/* Icon buttons */
+.icon-button,
+.close-button,
+.action-button {
+    min-width: 44px;
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Table action buttons */
+.table-action-btn {
+    min-width: 44px;
+    min-height: 44px;
+    padding: 10px;
+}
+
+/* Dropdown items */
+.dropdown-item,
+.menu-item {
+    min-height: 44px;
+    padding: 10px 16px;
+    display: flex;
+    align-items: center;
+}
+
+/* ============================================
+   KEYBOARD NAVIGATION
+   ============================================ */
+
+/* Tab order indicator (for development) */
+[tabindex]:not([tabindex="-1"]) {
+    position: relative;
+}
+
+/* Dropdown keyboard navigation */
+.dropdown[aria-expanded="true"] {
+    display: block;
+}
+
+/* Modal focus trap */
+.modal[aria-modal="true"] {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+}
+
+/* ============================================
+   ARIA LIVE REGIONS
+   ============================================ */
+
+/* Notification announcements */
+[role="alert"],
+[role="status"],
+[aria-live="polite"],
+[aria-live="assertive"] {
+    position: absolute;
+    left: -10000px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
+
+/* Visible notifications */
+.notification-toast[role="alert"] {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    left: auto;
+    width: auto;
+    height: auto;
+    overflow: visible;
+}
+
+/* ============================================
+   SEMANTIC HTML ENHANCEMENTS
+   ============================================ */
+
+/* Landmark regions */
+header[role="banner"],
+nav[role="navigation"],
+main[role="main"],
+aside[role="complementary"],
+footer[role="contentinfo"] {
+    display: block;
+}
+
+/* Table accessibility */
+table {
+    border-collapse: collapse;
+}
+
+th[scope="col"],
+th[scope="row"] {
+    font-weight: 700;
+}
+
+caption {
+    padding: 10px;
+    font-weight: 700;
+    text-align: left;
+}
+
+/* Form labels */
+label {
+    display: block;
+    margin-bottom: 4px;
+    font-weight: 600;
+}
+
+label[for] {
+    cursor: pointer;
+}
+
+/* Required field indicator */
+.required::after,
+[aria-required="true"] label::after {
+    content: " *";
+    color: var(--color-error);
+    font-weight: 700;
+}
+
+/* ============================================
+   ERROR ANNOUNCEMENTS
+   ============================================ */
+
+/* Error message container */
+.error-message[role="alert"] {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 12px;
+    background: var(--color-error-bg);
+    border: 1px solid var(--color-error);
+    border-radius: 6px;
+    color: var(--color-error);
+    margin-top: 4px;
+}
+
+.error-message::before {
+    content: "⚠";
+    font-size: 16px;
+}
+
+/* Success message */
+.success-message[role="status"] {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 12px;
+    background: var(--color-success-bg);
+    border: 1px solid var(--color-success);
+    border-radius: 6px;
+    color: var(--color-success);
+    margin-top: 4px;
+}
+
+.success-message::before {
+    content: "✓";
+    font-size: 16px;
+}
+
+/* ============================================
+   HIGH CONTRAST MODE SUPPORT
+   ============================================ */
+
+@media (prefers-contrast: high) {
+    * {
+        border-width: 2px !important;
+    }
+
+    button,
+    a,
+    input,
+    select,
+    textarea {
+        border: 2px solid currentColor !important;
+    }
+
+    *:focus-visible {
+        outline-width: 3px !important;
+        outline-offset: 3px !important;
+    }
+}
+
+/* ============================================
+   COLOR BLIND FRIENDLY PATTERNS
+   ============================================ */
+
+/* Use patterns in addition to colors */
+.status-success::before {
+    content: "✓ ";
+}
+
+.status-error::before {
+    content: "✗ ";
+}
+
+.status-warning::before {
+    content: "⚠ ";
+}
+
+.status-info::before {
+    content: "ℹ ";
+}
+
+/* ============================================
+   PRINT STYLES
+   ============================================ */
+
+@media print {
+
+    /* Hide non-essential elements */
+    .sidebar,
+    .navbar,
+    button,
+    .no-print {
+        display: none !important;
+    }
+
+    /* Ensure text is readable */
+    * {
+        color: #000 !important;
+        background: #fff !important;
+    }
+
+    /* Show links */
+    a[href]::after {
+        content: " (" attr(href) ")";
+    }
+
+    /* Page breaks */
+    h1,
+    h2,
+    h3 {
+        page-break-after: avoid;
+    }
+
+    table,
+    figure {
+        page-break-inside: avoid;
+    }
+}

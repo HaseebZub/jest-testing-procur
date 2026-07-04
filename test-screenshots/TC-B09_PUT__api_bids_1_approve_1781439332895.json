@@ -1,0 +1,10 @@
+{
+  "testId": "TC-B09",
+  "route": "PUT /api/bids/1/approve",
+  "method": "PUT",
+  "statusCode": 403,
+  "responseBody": {
+    "error": "Access denied"
+  },
+  "timestamp": 1781439332895
+}

@@ -1,0 +1,24 @@
+{
+  "testId": "TC-A21",
+  "route": "POST /api/auth/login",
+  "method": "POST",
+  "statusCode": 200,
+  "responseBody": {
+    "message": "Login successful",
+    "user": {
+      "id": 65,
+      "tenant_id": 13,
+      "name": "Vendor One Updated",
+      "email": "vendor1@test.com",
+      "role": "vendor",
+      "vendorId": 31,
+      "companyName": "VendorCo",
+      "contactPerson": "Vendor One",
+      "phone": null,
+      "address": null,
+      "taxNumber": null
+    },
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NjUsInRlbmFudElkIjoxMywicm9sZSI6InZlbmRvciIsImVtYWlsIjoidmVuZG9yMUB0ZXN0LmNvbSIsInRva2VuVmVyc2lvbiI6MCwidmVuZG9ySWQiOjMxLCJpYXQiOjE3ODE0MzkyNzMsImV4cCI6MTc4MjA0NDA3M30.XMfQwfcUBPP4xV3cAi3JUF-uhpOn-4tDvbF3J4G3NIo"
+  },
+  "timestamp": 1781439273132
+}

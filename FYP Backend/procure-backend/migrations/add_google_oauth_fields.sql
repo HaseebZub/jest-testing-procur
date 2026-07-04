@@ -1,0 +1,46 @@
+-- -- Add Google OAuth fields to users table
+-- -- Run this migration to support Google Sign-In
+
+-- -- Add google_id column if it doesn't exist
+-- DO $$ 
+-- BEGIN
+--     IF NOT EXISTS (
+--         SELECT 1 FROM information_schema.columns 
+--         WHERE table_name = 'users' AND column_name = 'google_id'
+--     ) THEN
+--         ALTER TABLE users ADD COLUMN google_id VARCHAR(255) UNIQUE;
+--         RAISE NOTICE 'Added google_id column to users table';
+--     ELSE
+--         RAISE NOTICE 'google_id column already exists';
+--     END IF;
+-- END $$;
+
+-- -- Add avatar column if it doesn't exist
+-- DO $$ 
+-- BEGIN
+--     IF NOT EXISTS (
+--         SELECT 1 FROM information_schema.columns 
+--         WHERE table_name = 'users' AND column_name = 'avatar'
+--     ) THEN
+--         ALTER TABLE users ADD COLUMN avatar TEXT;
+--         RAISE NOTICE 'Added avatar column to users table';
+--     ELSE
+--         RAISE NOTICE 'avatar column already exists';
+--     END IF;
+-- END $$;
+
+-- -- Create index on google_id for faster lookups
+-- DO $$
+-- BEGIN
+--     IF NOT EXISTS (
+--         SELECT 1 FROM pg_indexes 
+--         WHERE tablename = 'users' AND indexname = 'idx_users_google_id'
+--     ) THEN
+--         CREATE INDEX idx_users_google_id ON users(google_id);
+--         RAISE NOTICE 'Created index on google_id';
+--     ELSE
+--         RAISE NOTICE 'Index on google_id already exists';
+--     END IF;
+-- END $$;
+
+-- RAISE NOTICE '✅ Google OAuth migration completed successfully!';

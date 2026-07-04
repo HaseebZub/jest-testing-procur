@@ -1,0 +1,10 @@
+{
+  "testId": "TC-B06",
+  "route": "GET /api/bids/rfq/undefined/evaluate",
+  "method": "GET",
+  "statusCode": 500,
+  "responseBody": {
+    "error": "invalid input syntax for type integer: \"undefined\""
+  },
+  "timestamp": 1781439268622
+}

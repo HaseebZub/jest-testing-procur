@@ -1,0 +1,10 @@
+{
+  "testId": "TC-A13",
+  "route": "POST /api/auth/login",
+  "method": "POST",
+  "statusCode": 404,
+  "responseBody": {
+    "error": "This email does not exist"
+  },
+  "timestamp": 1781439117109
+}

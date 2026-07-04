@@ -1,0 +1,1586 @@
+/* =============================================================
+   PROCUREMENT OFFICER MODULE - LIGHT MODE THEME
+   Fintech SaaS Style: Dark Sidebar + White Content Area
+   Matches reference dashboard image exactly
+   ============================================================= */
+
+/* ─── Design Tokens ─────────────────────────────────────────── */
+:root {
+    /* Sidebar - Always dark */
+    --sidebar-bg: #0f172a;
+    --sidebar-border: rgba(255, 255, 255, 0.06);
+    --sidebar-icon-inactive: rgba(255, 255, 255, 0.45);
+    --sidebar-icon-active: #ffffff;
+    --sidebar-active-bg: rgba(255, 255, 255, 0.10);
+    --sidebar-hover-bg: rgba(255, 255, 255, 0.06);
+
+    /* Content area - Light */
+    --content-bg: #f1f5f9;
+    --topbar-bg: #ffffff;
+    --topbar-border: #e2e8f0;
+
+    /* Cards */
+    --card-bg-light: #ffffff;
+    --card-border-light: #e2e8f0;
+    --card-shadow-light: 0 1px 3px rgba(0, 0, 0, 0.06), 0 1px 2px rgba(0, 0, 0, 0.04);
+    --card-shadow-hover: 0 8px 24px rgba(0, 0, 0, 0.10);
+    --card-radius: 14px;
+
+    /* Typography */
+    --text-h1: #0f172a;
+    --text-h2: #1e293b;
+    --text-body: #334155;
+    --text-muted-light: #64748b;
+    --text-faint: #94a3b8;
+
+    /* Borders & Dividers */
+    --divider: #e2e8f0;
+    --input-border: #cbd5e1;
+    --input-bg-light: #f8fafc;
+
+    /* Brand Accent (Blue) */
+    --accent-blue: #2563eb;
+    --accent-blue-light: #eff6ff;
+    --accent-blue-mid: #dbeafe;
+    --accent-blue-dark: #1d4ed8;
+
+    /* Status Colors */
+    --success: #16a34a;
+    --success-bg: #f0fdf4;
+    --warning: #d97706;
+    --warning-bg: #fffbeb;
+    --danger: #dc2626;
+    --danger-bg: #fef2f2;
+    --info: #0891b2;
+    --info-bg: #ecfeff;
+    --purple: #7c3aed;
+    --purple-bg: #f5f3ff;
+
+    /* Charts */
+    --chart-grid-light: #e2e8f0;
+    --chart-text-light: #64748b;
+}
+
+/* =============================================================
+   ROOT LAYOUT OVERRIDES - Light Mode Enforcement
+   ============================================================= */
+
+body.light-theme .procurement-dashboard,
+body.light-theme .procurement-dashboard * {
+    box-sizing: border-box;
+}
+
+body.light-theme .procurement-dashboard {
+    background: var(--content-bg) !important;
+    color: var(--text-body) !important;
+}
+
+/* =============================================================
+   SIDEBAR - Keep Dark (Matches Reference Image)
+   ============================================================= */
+
+body.light-theme .modern-sidebar {
+    background: linear-gradient(160deg, #0f172a 0%, #1e293b 100%) !important;
+    border: 1px solid rgba(255, 255, 255, 0.06) !important;
+    box-shadow: 4px 0 24px rgba(0, 0, 0, 0.12) !important;
+}
+
+body.light-theme .modern-sidebar-header {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06) !important;
+}
+
+body.light-theme .logo-icon-wrapper {
+    background: linear-gradient(135deg, rgba(37, 99, 235, 0.25), rgba(37, 99, 235, 0.1)) !important;
+    color: #60a5fa !important;
+    box-shadow: 0 0 0 1px rgba(96, 165, 250, 0.2) !important;
+}
+
+body.light-theme .logo-text {
+    background: linear-gradient(135deg, #ffffff, #94a3b8) !important;
+    -webkit-background-clip: text !important;
+    background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+}
+
+body.light-theme .nav-icon {
+    color: var(--sidebar-icon-inactive) !important;
+}
+
+body.light-theme .modern-nav-item:hover .nav-icon-container {
+    background: var(--sidebar-hover-bg) !important;
+    box-shadow: none !important;
+}
+
+body.light-theme .modern-nav-item:hover .nav-icon {
+    color: #cbd5e1 !important;
+    filter: none !important;
+}
+
+body.light-theme .modern-nav-item.active .nav-icon-container {
+    background: rgba(37, 99, 235, 0.20) !important;
+    box-shadow: 0 0 0 1px rgba(37, 99, 235, 0.25), 0 4px 12px rgba(37, 99, 235, 0.15) !important;
+}
+
+body.light-theme .modern-nav-item.active .nav-icon {
+    color: #60a5fa !important;
+    filter: drop-shadow(0 0 8px rgba(96, 165, 250, 0.4)) !important;
+}
+
+body.light-theme .nav-label-text {
+    color: #e2e8f0 !important;
+    text-shadow: none !important;
+}
+
+body.light-theme .nav-label-capsule {
+    background: rgba(255, 255, 255, 0.08) !important;
+    border: 1px solid rgba(255, 255, 255, 0.10) !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2) !important;
+}
+
+body.light-theme .modern-sidebar-footer {
+    border-top: 1px solid rgba(255, 255, 255, 0.06) !important;
+}
+
+body.light-theme .footer-btn .nav-icon-container {
+    color: rgba(255, 255, 255, 0.5) !important;
+}
+
+body.light-theme .footer-btn:hover .nav-icon-container {
+    background: rgba(255, 255, 255, 0.06) !important;
+    color: #e2e8f0 !important;
+}
+
+body.light-theme .profile-avatar {
+    background: linear-gradient(135deg, rgba(37, 99, 235, 0.25), rgba(37, 99, 235, 0.1)) !important;
+    color: #60a5fa !important;
+    box-shadow: 0 0 0 2px rgba(96, 165, 250, 0.2) !important;
+}
+
+body.light-theme .modern-sidebar-nav::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.12) !important;
+}
+
+body.light-theme .icon-badge {
+    background: linear-gradient(135deg, #2563eb, #1d4ed8) !important;
+    color: #ffffff !important;
+}
+
+/* =============================================================
+   MAIN CONTENT AREA
+   ============================================================= */
+
+body.light-theme .modern-procurement-main {
+    background: var(--content-bg) !important;
+}
+
+/* Top Bar */
+body.light-theme .procurement-topbar {
+    background: var(--topbar-bg) !important;
+    border-bottom: 1px solid var(--topbar-border) !important;
+    padding: 16px 32px !important;
+    margin-bottom: 0 !important;
+    border-radius: 0 !important;
+}
+
+body.light-theme .page-title {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%) !important;
+    -webkit-background-clip: text !important;
+    background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+    font-size: 24px !important;
+    font-weight: 700 !important;
+    letter-spacing: -0.5px !important;
+}
+
+body.light-theme .topbar-user-info {
+    background: var(--accent-blue-light) !important;
+    border: 1px solid var(--accent-blue-mid) !important;
+    box-shadow: none !important;
+}
+
+body.light-theme .user-label {
+    color: var(--accent-blue) !important;
+    font-weight: 500 !important;
+}
+
+body.light-theme .user-id {
+    color: var(--accent-blue-dark) !important;
+}
+
+/* Module Content Wrapper */
+body.light-theme .module-content-wrapper {
+    background: var(--content-bg) !important;
+    padding: 24px 0 0 0 !important;
+}
+
+/* =============================================================
+   GLASS CARDS → CLEAN WHITE CARDS
+   ============================================================= */
+
+body.light-theme .glass-card,
+body.light-theme .dashboard-kpi-card,
+body.light-theme .risk-tracking-card,
+body.light-theme .workflow-pipeline,
+body.light-theme .vendor-card,
+body.light-theme .ai-insight-card,
+body.light-theme .alert-item,
+body.light-theme .ai-flag-item,
+body.light-theme .stat-card,
+body.light-theme .metric-card,
+body.light-theme .info-card,
+body.light-theme .chart-card,
+body.light-theme .data-card,
+body.light-theme .filter-card,
+body.light-theme .section-card,
+body.light-theme .form-card,
+body.light-theme .summary-card,
+body.light-theme .detail-card,
+body.light-theme .table-card,
+body.light-theme .report-card,
+body.light-theme .action-card,
+body.light-theme .comparison-card,
+body.light-theme .performance-card,
+body.light-theme .analytics-card,
+body.light-theme .optimization-card {
+    background: var(--card-bg-light) !important;
+    border: 1px solid var(--card-border-light) !important;
+    box-shadow: var(--card-shadow-light) !important;
+    backdrop-filter: none !important;
+    animation: lightCardReveal 0.4s ease forwards !important;
+}
+
+body.light-theme .glass-card:hover,
+body.light-theme .dashboard-kpi-card:hover,
+body.light-theme .risk-tracking-card:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: var(--card-shadow-hover) !important;
+    border-color: #cbd5e1 !important;
+}
+
+body.light-theme .glass-card::before {
+    display: none !important;
+}
+
+@keyframes lightCardReveal {
+    from {
+        opacity: 0;
+        transform: translateY(16px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =============================================================
+   TYPOGRAPHY - All Text Visible on White Background
+   ============================================================= */
+
+body.light-theme .section-title,
+body.light-theme .widget-title,
+body.light-theme h1,
+body.light-theme h2,
+body.light-theme h3,
+body.light-theme h4,
+body.light-theme h5,
+body.light-theme h6 {
+    color: var(--text-h1) !important;
+    -webkit-text-fill-color: var(--text-h1) !important;
+    background: none !important;
+}
+
+body.light-theme .section-title {
+    font-size: 18px !important;
+    font-weight: 700 !important;
+    color: #1e293b !important;
+    -webkit-text-fill-color: #1e293b !important;
+    margin-bottom: 16px !important;
+}
+
+body.light-theme .widget-title {
+    font-size: 15px !important;
+    font-weight: 600 !important;
+    color: #1e293b !important;
+    -webkit-text-fill-color: #1e293b !important;
+}
+
+/* KPI Cards Text */
+body.light-theme .kpi-value,
+body.light-theme .risk-value {
+    background: linear-gradient(135deg, #0f172a, #1e293b) !important;
+    -webkit-background-clip: text !important;
+    background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+    font-size: 30px !important;
+    font-weight: 800 !important;
+}
+
+body.light-theme .kpi-label,
+body.light-theme .kpi-title,
+body.light-theme .kpi-subtitle,
+body.light-theme .risk-title {
+    color: var(--text-muted-light) !important;
+    -webkit-text-fill-color: var(--text-muted-light) !important;
+    background: none !important;
+}
+
+body.light-theme .kpi-subtitle {
+    font-size: 12px !important;
+    color: var(--text-faint) !important;
+    -webkit-text-fill-color: var(--text-faint) !important;
+}
+
+/* General body text */
+body.light-theme p,
+body.light-theme span:not(.nav-label-text):not(.logo-text):not(.user-id),
+body.light-theme label,
+body.light-theme li,
+body.light-theme td,
+body.light-theme th {
+    color: var(--text-body) !important;
+    -webkit-text-fill-color: var(--text-body) !important;
+}
+
+body.light-theme .text-muted,
+body.light-theme .muted,
+body.light-theme .subtitle,
+body.light-theme .vendor-meta,
+body.light-theme .metric-label,
+body.light-theme .stage-percentage,
+body.light-theme .flag-invoice,
+body.light-theme .flag-details,
+body.light-theme .insight-message,
+body.light-theme .alert-message,
+body.light-theme .alert-time {
+    color: var(--text-muted-light) !important;
+    -webkit-text-fill-color: var(--text-muted-light) !important;
+}
+
+/* =============================================================
+   DASHBOARD SECTIONS
+   ============================================================= */
+
+body.light-theme .dashboard-home-container,
+body.light-theme .dashboard-section {
+    background: transparent !important;
+}
+
+body.light-theme .dashboard-section {
+    margin-bottom: 28px !important;
+}
+
+body.light-theme .risk-section-header {
+    display: flex !important;
+    align-items: center !important;
+    gap: 10px !important;
+    margin-bottom: 16px !important;
+}
+
+body.light-theme .risk-section-header .risk-icon-pulse {
+    color: var(--danger) !important;
+}
+
+/* KPI Grid */
+body.light-theme .dashboard-kpi-row {
+    display: grid !important;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)) !important;
+    gap: 16px !important;
+}
+
+body.light-theme .kpi-card-header {
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: flex-start !important;
+    margin-bottom: 12px !important;
+}
+
+body.light-theme .kpi-icon-wrapper {
+    border-radius: 12px !important;
+    background: var(--accent-blue-light) !important;
+}
+
+/* KPI Trend Badge */
+body.light-theme .kpi-trend.up {
+    background: var(--success-bg) !important;
+    color: var(--success) !important;
+    border-radius: 20px !important;
+    padding: 4px 10px !important;
+    font-size: 12px !important;
+    font-weight: 600 !important;
+}
+
+body.light-theme .kpi-trend.down {
+    background: var(--danger-bg) !important;
+    color: var(--danger) !important;
+    border-radius: 20px !important;
+    padding: 4px 10px !important;
+    font-size: 12px !important;
+    font-weight: 600 !important;
+}
+
+/* Risk Grid */
+body.light-theme .risk-tracking-grid {
+    display: grid !important;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)) !important;
+    gap: 16px !important;
+}
+
+body.light-theme .risk-trend-badge {
+    border-radius: 20px !important;
+    padding: 4px 10px !important;
+    font-size: 12px !important;
+    font-weight: 600 !important;
+    display: flex !important;
+    align-items: center !important;
+    gap: 4px !important;
+}
+
+/* Workflow Grid */
+body.light-theme .workflow-grid {
+    display: grid !important;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)) !important;
+    gap: 16px !important;
+}
+
+body.light-theme .workflow-total {
+    background: var(--accent-blue-light) !important;
+    color: var(--accent-blue) !important;
+    border-radius: 20px !important;
+    padding: 4px 12px !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+}
+
+body.light-theme .stage-progress-bar {
+    background: #e2e8f0 !important;
+    border-radius: 4px !important;
+    height: 6px !important;
+    overflow: hidden !important;
+}
+
+body.light-theme .stage-name {
+    color: var(--text-body) !important;
+    -webkit-text-fill-color: var(--text-body) !important;
+    font-size: 13px !important;
+    font-weight: 500 !important;
+}
+
+body.light-theme .stage-count {
+    color: var(--text-muted-light) !important;
+    -webkit-text-fill-color: var(--text-muted-light) !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+}
+
+/* Financial Grid */
+body.light-theme .financial-grid {
+    display: grid !important;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)) !important;
+    gap: 16px !important;
+}
+
+/* Vendor Cards */
+body.light-theme .vendor-name {
+    color: var(--text-h1) !important;
+    -webkit-text-fill-color: var(--text-h1) !important;
+    font-weight: 600 !important;
+}
+
+body.light-theme .vendor-health-badge {
+    border-radius: 10px !important;
+    padding: 8px 12px !important;
+    text-align: center !important;
+}
+
+body.light-theme .vendor-metric {
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    padding: 8px 0 !important;
+    border-bottom: 1px solid #f1f5f9 !important;
+}
+
+body.light-theme .metric-value {
+    font-weight: 600 !important;
+    color: var(--text-h2) !important;
+    -webkit-text-fill-color: var(--text-h2) !important;
+}
+
+/* AI Flag Items */
+body.light-theme .ai-flag-item,
+body.light-theme .ai-insight-card {
+    border-radius: 10px !important;
+    padding: 14px !important;
+    border: 1px solid var(--card-border-light) !important;
+    background: var(--card-bg-light) !important;
+    margin-bottom: 8px !important;
+}
+
+body.light-theme .flag-type,
+body.light-theme .insight-title,
+body.light-theme .alert-title {
+    color: var(--text-h2) !important;
+    -webkit-text-fill-color: var(--text-h2) !important;
+    font-weight: 600 !important;
+}
+
+/* Alert Items */
+body.light-theme .alert-item {
+    display: flex !important;
+    align-items: flex-start !important;
+    gap: 12px !important;
+    padding: 14px !important;
+    border-radius: 10px !important;
+    border-bottom: 1px solid #f1f5f9 !important;
+    transition: background 0.15s ease !important;
+}
+
+body.light-theme .alert-item:hover {
+    background: #f8fafc !important;
+}
+
+body.light-theme .alert-arrow {
+    color: var(--text-faint) !important;
+    flex-shrink: 0 !important;
+}
+
+/* Cost Metrics */
+body.light-theme .cost-metrics-grid {
+    display: grid !important;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)) !important;
+    gap: 12px !important;
+}
+
+/* Insight Saving */
+body.light-theme .insight-saving {
+    background: var(--success-bg) !important;
+    color: var(--success) !important;
+    border-radius: 8px !important;
+    padding: 6px 10px !important;
+    font-size: 12px !important;
+    font-weight: 600 !important;
+    margin: 8px 0 !important;
+}
+
+/* Confidence Bar */
+body.light-theme .confidence-progress {
+    background: #e2e8f0 !important;
+    border-radius: 4px !important;
+    height: 5px !important;
+    overflow: hidden !important;
+    flex: 1 !important;
+}
+
+body.light-theme .confidence-label,
+body.light-theme .confidence-value {
+    color: var(--text-muted-light) !important;
+    -webkit-text-fill-color: var(--text-muted-light) !important;
+    font-size: 12px !important;
+}
+
+/* =============================================================
+   BUTTONS
+   ============================================================= */
+
+body.light-theme .btn-primary {
+    background: linear-gradient(135deg, var(--accent-blue) 0%, var(--accent-blue-dark) 100%) !important;
+    color: #ffffff !important;
+    box-shadow: 0 2px 8px rgba(37, 99, 235, 0.25) !important;
+    border: none !important;
+}
+
+body.light-theme .btn-primary:hover {
+    transform: translateY(-1px) !important;
+    box-shadow: 0 4px 16px rgba(37, 99, 235, 0.35) !important;
+}
+
+body.light-theme .btn-secondary {
+    background: var(--topbar-bg) !important;
+    color: var(--text-h2) !important;
+    border: 1px solid var(--card-border-light) !important;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05) !important;
+}
+
+body.light-theme .btn-secondary:hover {
+    background: #f8fafc !important;
+    border-color: #cbd5e1 !important;
+    transform: translateY(-1px) !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08) !important;
+}
+
+body.light-theme .quick-action-btn {
+    background: var(--topbar-bg) !important;
+    color: var(--text-h2) !important;
+    border: 1px solid var(--card-border-light) !important;
+    box-shadow: var(--card-shadow-light) !important;
+}
+
+body.light-theme .quick-action-btn:hover {
+    background: var(--accent-blue-light) !important;
+    border-color: var(--accent-blue-mid) !important;
+    color: var(--accent-blue) !important;
+    transform: translateY(-1px) !important;
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.12) !important;
+}
+
+body.light-theme .quick-action-btn svg {
+    color: var(--accent-blue) !important;
+}
+
+/* =============================================================
+   TABLES
+   ============================================================= */
+
+body.light-theme table,
+body.light-theme .data-table,
+body.light-theme .order-table,
+body.light-theme .rfq-table,
+body.light-theme .vendor-table,
+body.light-theme .invoice-table,
+body.light-theme .po-table {
+    background: var(--card-bg-light) !important;
+    border: 1px solid var(--card-border-light) !important;
+    border-radius: var(--card-radius) !important;
+}
+
+body.light-theme th,
+body.light-theme .table-header,
+body.light-theme thead,
+body.light-theme thead tr,
+body.light-theme thead th {
+    background: #f8fafc !important;
+    color: var(--text-muted-light) !important;
+    -webkit-text-fill-color: var(--text-muted-light) !important;
+    border-bottom: 1px solid var(--card-border-light) !important;
+    font-size: 12px !important;
+    font-weight: 600 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.5px !important;
+}
+
+body.light-theme td,
+body.light-theme tbody tr td {
+    color: var(--text-body) !important;
+    -webkit-text-fill-color: var(--text-body) !important;
+    border-bottom: 1px solid #f1f5f9 !important;
+    background: transparent !important;
+}
+
+body.light-theme tbody tr:hover td,
+body.light-theme tr:hover {
+    background: #f8fafc !important;
+}
+
+body.light-theme tbody tr:last-child td {
+    border-bottom: none !important;
+}
+
+/* =============================================================
+   FORM INPUTS & SELECTS
+   ============================================================= */
+
+body.light-theme input,
+body.light-theme select,
+body.light-theme textarea,
+body.light-theme .form-input,
+body.light-theme .form-select,
+body.light-theme .search-input,
+body.light-theme .filter-input {
+    background: var(--input-bg-light) !important;
+    color: var(--text-h2) !important;
+    border: 1px solid var(--input-border) !important;
+    border-radius: 8px !important;
+    padding: 10px 14px !important;
+}
+
+body.light-theme input:focus,
+body.light-theme select:focus,
+body.light-theme textarea:focus {
+    border-color: var(--accent-blue) !important;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12) !important;
+    outline: none !important;
+    background: #ffffff !important;
+}
+
+body.light-theme input::placeholder,
+body.light-theme textarea::placeholder {
+    color: var(--text-faint) !important;
+    -webkit-text-fill-color: var(--text-faint) !important;
+}
+
+body.light-theme label {
+    color: var(--text-h2) !important;
+    font-weight: 500 !important;
+    font-size: 13px !important;
+}
+
+/* =============================================================
+   STATUS BADGES & PILLS
+   ============================================================= */
+
+body.light-theme .status-badge,
+body.light-theme .badge,
+body.light-theme .tag,
+body.light-theme .pill {
+    border-radius: 20px !important;
+    padding: 3px 10px !important;
+    font-size: 12px !important;
+    font-weight: 600 !important;
+}
+
+/* Active / Approved / Success */
+body.light-theme .status-active,
+body.light-theme .status-approved,
+body.light-theme .status-completed,
+body.light-theme .status-matched,
+body.light-theme .status-delivered,
+body.light-theme [class*="status-success"],
+body.light-theme [class*="badge-success"],
+body.light-theme [class*="tag-success"] {
+    background: var(--success-bg) !important;
+    color: var(--success) !important;
+}
+
+/* Pending / In Progress / Warning */
+body.light-theme .status-pending,
+body.light-theme .status-progress,
+body.light-theme .status-review,
+body.light-theme .status-awaiting,
+body.light-theme [class*="status-warning"],
+body.light-theme [class*="badge-warning"] {
+    background: var(--warning-bg) !important;
+    color: var(--warning) !important;
+}
+
+/* Rejected / Failed / Danger */
+body.light-theme .status-rejected,
+body.light-theme .status-failed,
+body.light-theme .status-overdue,
+body.light-theme .status-expired,
+body.light-theme [class*="status-danger"],
+body.light-theme [class*="badge-danger"],
+body.light-theme [class*="status-error"],
+body.light-theme [class*="badge-error"] {
+    background: var(--danger-bg) !important;
+    color: var(--danger) !important;
+}
+
+/* Draft / Info */
+body.light-theme .status-draft,
+body.light-theme .status-info,
+body.light-theme [class*="status-info"],
+body.light-theme [class*="badge-info"] {
+    background: var(--accent-blue-light) !important;
+    color: var(--accent-blue) !important;
+}
+
+/* =============================================================
+   BREADCRUMBS
+   ============================================================= */
+
+body.light-theme .breadcrumb {
+    color: var(--text-muted-light) !important;
+}
+
+body.light-theme .breadcrumb-item.active {
+    color: var(--text-h2) !important;
+    -webkit-text-fill-color: var(--text-h2) !important;
+}
+
+body.light-theme .breadcrumb-item:hover {
+    color: var(--accent-blue) !important;
+    -webkit-text-fill-color: var(--accent-blue) !important;
+}
+
+/* =============================================================
+   CHARTS (Recharts)
+   ============================================================= */
+
+body.light-theme .recharts-text,
+body.light-theme .recharts-cartesian-axis-tick-value,
+body.light-theme .recharts-legend-item-text {
+    fill: var(--chart-text-light) !important;
+    color: var(--chart-text-light) !important;
+}
+
+body.light-theme .recharts-cartesian-grid-horizontal line,
+body.light-theme .recharts-cartesian-grid-vertical line {
+    stroke: var(--chart-grid-light) !important;
+}
+
+body.light-theme .recharts-tooltip-wrapper .recharts-default-tooltip {
+    background: var(--card-bg-light) !important;
+    border: 1px solid var(--card-border-light) !important;
+    border-radius: 10px !important;
+    box-shadow: var(--card-shadow-hover) !important;
+    color: var(--text-body) !important;
+}
+
+body.light-theme .recharts-tooltip-label {
+    color: var(--text-h2) !important;
+    font-weight: 600 !important;
+}
+
+body.light-theme .recharts-tooltip-item {
+    color: var(--text-body) !important;
+}
+
+/* =============================================================
+   MODALS & OVERLAYS
+   ============================================================= */
+
+body.light-theme .modal,
+body.light-theme .modal-overlay,
+body.light-theme .dialog-overlay {
+    background: rgba(15, 23, 42, 0.5) !important;
+}
+
+body.light-theme .modal-content,
+body.light-theme .dialog-content,
+body.light-theme .modal-panel {
+    background: var(--card-bg-light) !important;
+    border: 1px solid var(--card-border-light) !important;
+    border-radius: 16px !important;
+    box-shadow: 0 24px 64px rgba(0, 0, 0, 0.15) !important;
+    color: var(--text-body) !important;
+}
+
+body.light-theme .modal-header,
+body.light-theme .dialog-header {
+    border-bottom: 1px solid var(--divider) !important;
+}
+
+body.light-theme .modal-footer,
+body.light-theme .dialog-footer {
+    border-top: 1px solid var(--divider) !important;
+}
+
+/* =============================================================
+   SCROLLBARS - Main Content Area
+   ============================================================= */
+
+body.light-theme .module-content-wrapper::-webkit-scrollbar,
+body.light-theme .modern-procurement-main::-webkit-scrollbar {
+    width: 6px;
+}
+
+body.light-theme .module-content-wrapper::-webkit-scrollbar-track,
+body.light-theme .modern-procurement-main::-webkit-scrollbar-track {
+    background: #f1f5f9;
+}
+
+body.light-theme .module-content-wrapper::-webkit-scrollbar-thumb,
+body.light-theme .modern-procurement-main::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 3px;
+}
+
+body.light-theme .module-content-wrapper::-webkit-scrollbar-thumb:hover,
+body.light-theme .modern-procurement-main::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+}
+
+/* =============================================================
+   MODULE-SPECIFIC OVERRIDES
+   ============================================================= */
+
+/* --- Dashboard Home --- */
+body.light-theme .dashboard-home-container {
+    padding: 0 !important;
+}
+
+/* --- Order Tracking --- */
+body.light-theme .order-tracking-container,
+body.light-theme .order-status-card,
+body.light-theme .tracking-timeline,
+body.light-theme .timeline-step {
+    background: var(--card-bg-light) !important;
+    color: var(--text-body) !important;
+}
+
+body.light-theme .timeline-connector {
+    background: var(--divider) !important;
+}
+
+body.light-theme .timeline-step.completed .timeline-icon {
+    background: var(--success-bg) !important;
+    border-color: var(--success) !important;
+}
+
+/* --- Invoice Matching --- */
+body.light-theme .invoice-upload-zone,
+body.light-theme .upload-area,
+body.light-theme .drop-zone {
+    background: var(--accent-blue-light) !important;
+    border: 2px dashed var(--accent-blue-mid) !important;
+    color: var(--accent-blue) !important;
+    border-radius: 12px !important;
+}
+
+body.light-theme .invoice-upload-zone:hover,
+body.light-theme .upload-area:hover {
+    background: var(--accent-blue-mid) !important;
+    border-color: var(--accent-blue) !important;
+}
+
+/* --- RFQ Management --- */
+body.light-theme .rfq-card,
+body.light-theme .rfq-row,
+body.light-theme .rfq-item {
+    background: var(--card-bg-light) !important;
+    border: 1px solid var(--card-border-light) !important;
+    border-radius: 12px !important;
+}
+
+/* --- Rate Optimization --- */
+body.light-theme .optimization-item,
+body.light-theme .rate-card {
+    background: var(--card-bg-light) !important;
+    border: 1px solid var(--card-border-light) !important;
+}
+
+/* --- Vendor Comparison --- */
+body.light-theme .comparison-header,
+body.light-theme .comparison-cell,
+body.light-theme .compare-table th,
+body.light-theme .compare-table td {
+    border: 1px solid var(--card-border-light) !important;
+}
+
+body.light-theme .comparison-winner {
+    background: var(--accent-blue-light) !important;
+    border-color: var(--accent-blue-mid) !important;
+}
+
+/* --- Vendor Profile --- */
+body.light-theme .profile-hero,
+body.light-theme .vendor-profile-header {
+    background: linear-gradient(135deg, var(--accent-blue-light) 0%, #f0f9ff 100%) !important;
+    border: 1px solid var(--accent-blue-mid) !important;
+    border-radius: var(--card-radius) !important;
+}
+
+/* --- Alerts & Notifications --- */
+body.light-theme .alert-critical,
+body.light-theme .notification-critical {
+    background: var(--danger-bg) !important;
+    border-left: 3px solid var(--danger) !important;
+}
+
+body.light-theme .alert-high,
+body.light-theme .notification-high {
+    background: var(--warning-bg) !important;
+    border-left: 3px solid var(--warning) !important;
+}
+
+body.light-theme .alert-medium,
+body.light-theme .notification-medium {
+    background: var(--accent-blue-light) !important;
+    border-left: 3px solid var(--accent-blue) !important;
+}
+
+/* --- Report Generation --- */
+body.light-theme .report-option,
+body.light-theme .report-type-btn {
+    background: var(--card-bg-light) !important;
+    border: 1px solid var(--card-border-light) !important;
+    color: var(--text-h2) !important;
+}
+
+body.light-theme .report-option:hover,
+body.light-theme .report-type-btn:hover {
+    border-color: var(--accent-blue) !important;
+    background: var(--accent-blue-light) !important;
+    color: var(--accent-blue) !important;
+}
+
+body.light-theme .report-option.selected,
+body.light-theme .report-type-btn.active {
+    background: var(--accent-blue-light) !important;
+    border-color: var(--accent-blue) !important;
+    color: var(--accent-blue) !important;
+}
+
+/* --- Contract Management --- */
+body.light-theme .contract-card,
+body.light-theme .contract-item {
+    background: var(--card-bg-light) !important;
+    border: 1px solid var(--card-border-light) !important;
+    border-radius: 12px !important;
+}
+
+/* --- Data Upload --- */
+body.light-theme .data-upload-container,
+body.light-theme .upload-progress-bar {
+    background: #e2e8f0 !important;
+    border-radius: 8px !important;
+}
+
+body.light-theme .upload-progress-fill {
+    background: linear-gradient(90deg, var(--accent-blue), var(--accent-blue-dark)) !important;
+}
+
+/* =============================================================
+   DIVIDERS & SEPARATORS
+   ============================================================= */
+
+body.light-theme hr,
+body.light-theme .divider,
+body.light-theme .separator {
+    border-color: var(--divider) !important;
+}
+
+/* =============================================================
+   DROPDOWN MENUS
+   ============================================================= */
+
+body.light-theme .dropdown-menu,
+body.light-theme .context-menu,
+body.light-theme .popover {
+    background: var(--card-bg-light) !important;
+    border: 1px solid var(--card-border-light) !important;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12) !important;
+    border-radius: 10px !important;
+}
+
+body.light-theme .dropdown-item,
+body.light-theme .menu-item {
+    color: var(--text-body) !important;
+    -webkit-text-fill-color: var(--text-body) !important;
+}
+
+body.light-theme .dropdown-item:hover,
+body.light-theme .menu-item:hover {
+    background: var(--accent-blue-light) !important;
+    color: var(--accent-blue) !important;
+    -webkit-text-fill-color: var(--accent-blue) !important;
+}
+
+/* =============================================================
+   NOTIFICATION DROPDOWN - Also Light
+   ============================================================= */
+
+body.light-theme .notification-dropdown {
+    background: var(--card-bg-light) !important;
+    border: 1px solid var(--card-border-light) !important;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.12) !important;
+}
+
+/* =============================================================
+   PROGRESS BARS
+   ============================================================= */
+
+body.light-theme .progress-bar,
+body.light-theme .score-bar {
+    background: #e2e8f0 !important;
+    border-radius: 4px !important;
+    overflow: hidden !important;
+}
+
+/* =============================================================
+   ICONS - Ensure Visibility
+   ============================================================= */
+
+body.light-theme .module-content-wrapper svg:not(.nav-icon),
+body.light-theme .modern-procurement-main svg:not(.nav-icon) {
+    color: currentColor !important;
+}
+
+/* =============================================================
+   SELECTION HIGHLIGHT (Vendor Selection, etc.)
+   ============================================================= */
+
+body.light-theme .selected-row,
+body.light-theme .selected-card,
+body.light-theme tr.selected,
+body.light-theme .row-selected {
+    background: var(--accent-blue-light) !important;
+    border-color: var(--accent-blue-mid) !important;
+}
+
+/* =============================================================
+   TABS & SEGMENTS
+   ============================================================= */
+
+body.light-theme .tab-group,
+body.light-theme .segment-control {
+    background: #f1f5f9 !important;
+    border-radius: 10px !important;
+    padding: 4px !important;
+}
+
+body.light-theme .tab-btn,
+body.light-theme .segment-btn {
+    color: var(--text-muted-light) !important;
+    -webkit-text-fill-color: var(--text-muted-light) !important;
+    border-radius: 8px !important;
+    transition: all 0.2s ease !important;
+}
+
+body.light-theme .tab-btn.active,
+body.light-theme .segment-btn.active {
+    background: var(--card-bg-light) !important;
+    color: var(--text-h2) !important;
+    -webkit-text-fill-color: var(--text-h2) !important;
+    box-shadow: var(--card-shadow-light) !important;
+}
+
+/* =============================================================
+   LOADING STATES
+   ============================================================= */
+
+body.light-theme .skeleton {
+    background: linear-gradient(90deg, #f1f5f9 25%, #e2e8f0 50%, #f1f5f9 75%) !important;
+    background-size: 200% 100% !important;
+    animation: shimmerLight 1.5s infinite !important;
+}
+
+@keyframes shimmerLight {
+    0% {
+        background-position: 200% 0;
+    }
+
+    100% {
+        background-position: -200% 0;
+    }
+}
+
+/* =============================================================
+   HELP TEXT & EMPTY STATES
+   ============================================================= */
+
+body.light-theme .empty-state,
+body.light-theme .no-data,
+body.light-theme .no-results {
+    color: var(--text-muted-light) !important;
+    -webkit-text-fill-color: var(--text-muted-light) !important;
+}
+
+body.light-theme .empty-state svg,
+body.light-theme .no-data svg {
+    color: var(--text-faint) !important;
+}
+
+/* =============================================================
+   SCORE / HEALTH INDICATORS
+   ============================================================= */
+
+body.light-theme .health-score {
+    font-size: 22px !important;
+    font-weight: 800 !important;
+}
+
+body.light-theme .health-label {
+    font-size: 11px !important;
+    font-weight: 500 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.5px !important;
+}
+
+/* =============================================================
+   VENDOR RISK ANALYTICS
+   ============================================================= */
+
+body.light-theme .risk-meter,
+body.light-theme .risk-gauge {
+    background: #f1f5f9 !important;
+}
+
+body.light-theme .risk-level-low {
+    color: var(--success) !important;
+    background: var(--success-bg) !important;
+}
+
+body.light-theme .risk-level-medium {
+    color: var(--warning) !important;
+    background: var(--warning-bg) !important;
+}
+
+body.light-theme .risk-level-high {
+    color: var(--danger) !important;
+    background: var(--danger-bg) !important;
+}
+
+/* =============================================================
+   SPEND ANALYTICS
+   ============================================================= */
+
+body.light-theme .spend-category-item,
+body.light-theme .spend-row {
+    border-bottom: 1px solid #f1f5f9 !important;
+    padding: 12px 0 !important;
+}
+
+/* =============================================================
+   VENDOR ANALYTICS
+   ============================================================= */
+
+body.light-theme .analytics-filter-bar,
+body.light-theme .filter-bar {
+    background: var(--card-bg-light) !important;
+    border: 1px solid var(--card-border-light) !important;
+    border-radius: 12px !important;
+    padding: 12px 16px !important;
+}
+
+/* =============================================================
+   PO CREATION
+   ============================================================= */
+
+body.light-theme .po-form-section {
+    background: var(--card-bg-light) !important;
+    border: 1px solid var(--card-border-light) !important;
+    border-radius: var(--card-radius) !important;
+    padding: 20px !important;
+    margin-bottom: 16px !important;
+}
+
+body.light-theme .po-form-section-title {
+    color: var(--text-h2) !important;
+    -webkit-text-fill-color: var(--text-h2) !important;
+    font-weight: 600 !important;
+    border-bottom: 1px solid var(--divider) !important;
+    padding-bottom: 12px !important;
+    margin-bottom: 16px !important;
+}
+
+/* =============================================================
+   DATA UPLOAD MODULE
+   ============================================================= */
+
+body.light-theme .upload-container {
+    background: var(--card-bg-light) !important;
+    border: 1px solid var(--card-border-light) !important;
+    border-radius: var(--card-radius) !important;
+}
+
+/* =============================================================
+   VENDOR SELECTION PAGE
+   ============================================================= */
+
+body.light-theme .selection-card {
+    background: var(--card-bg-light) !important;
+    border: 1px solid var(--card-border-light) !important;
+    border-radius: var(--card-radius) !important;
+}
+
+body.light-theme .selection-card.recommended {
+    border-color: var(--accent-blue) !important;
+    box-shadow: 0 0 0 2px var(--accent-blue-mid) !important;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   FORCE FIX legacy dark-hardcoded inline styles via cascading
+   ─────────────────────────────────────────────────────────────
+   These override common inline style patterns used in the JSX
+   ═══════════════════════════════════════════════════════════════ */
+
+/* Any element forced to white text inside the main content area */
+body.light-theme .modern-procurement-main .widget-title,
+body.light-theme .modern-procurement-main .section-title {
+    color: #1e293b !important;
+    -webkit-text-fill-color: #1e293b !important;
+    background: none !important;
+}
+
+body.light-theme .modern-procurement-main .kpi-label {
+    color: #64748b !important;
+    -webkit-text-fill-color: #64748b !important;
+    background: none !important;
+}
+
+/* Rechart container text */
+body.light-theme .recharts-surface text {
+    fill: #64748b !important;
+}
+
+/* ─── Subtle top border accent on cards ─────────────────────── */
+body.light-theme .glass-card,
+body.light-theme .dashboard-kpi-card,
+body.light-theme .risk-tracking-card,
+body.light-theme .workflow-pipeline {
+    border-top: 2px solid transparent !important;
+    background-clip: padding-box !important;
+}
+
+/* =============================================================
+   TAILWIND UTILITY CLASS OVERRIDES (Light Mode)
+   Scoped to the main content area only so the dark sidebar
+   is intentionally unaffected.
+   ============================================================= */
+
+/* ── Text colors ──────────────────────────────────────────── */
+body.light-theme .modern-procurement-main .text-white,
+body.light-theme .modern-procurement-main h1.text-white,
+body.light-theme .modern-procurement-main h2.text-white,
+body.light-theme .modern-procurement-main h3.text-white,
+body.light-theme .modern-procurement-main h4.text-white,
+body.light-theme .modern-procurement-main h5.text-white,
+body.light-theme .modern-procurement-main div.text-white,
+body.light-theme .modern-procurement-main span.text-white,
+body.light-theme .modern-procurement-main p.text-white {
+    color: #1e293b !important;
+    -webkit-text-fill-color: #1e293b !important;
+}
+
+body.light-theme .modern-procurement-main .text-gray-100,
+body.light-theme .modern-procurement-main .text-gray-200 {
+    color: #374151 !important;
+    -webkit-text-fill-color: #374151 !important;
+}
+
+body.light-theme .modern-procurement-main .text-gray-300 {
+    color: #4b5563 !important;
+    -webkit-text-fill-color: #4b5563 !important;
+}
+
+body.light-theme .modern-procurement-main .text-gray-400,
+body.light-theme .modern-procurement-main .text-gray-500 {
+    color: #6b7280 !important;
+    -webkit-text-fill-color: #6b7280 !important;
+}
+
+body.light-theme .modern-procurement-main .text-gray-600,
+body.light-theme .modern-procurement-main .text-gray-700 {
+    color: #374151 !important;
+    -webkit-text-fill-color: #374151 !important;
+}
+
+/* ── Green/Red/Blue semantic text keeps its color ───────────── */
+body.light-theme .modern-procurement-main .text-green-400 {
+    color: #16a34a !important;
+    -webkit-text-fill-color: #16a34a !important;
+}
+
+body.light-theme .modern-procurement-main .text-green-300 {
+    color: #15803d !important;
+    -webkit-text-fill-color: #15803d !important;
+}
+
+body.light-theme .modern-procurement-main .text-red-400 {
+    color: #dc2626 !important;
+    -webkit-text-fill-color: #dc2626 !important;
+}
+
+body.light-theme .modern-procurement-main .text-red-300 {
+    color: #b91c1c !important;
+    -webkit-text-fill-color: #b91c1c !important;
+}
+
+body.light-theme .modern-procurement-main .text-blue-400 {
+    color: #2563eb !important;
+    -webkit-text-fill-color: #2563eb !important;
+}
+
+body.light-theme .modern-procurement-main .text-blue-300 {
+    color: #1d4ed8 !important;
+    -webkit-text-fill-color: #1d4ed8 !important;
+}
+
+body.light-theme .modern-procurement-main .text-yellow-400 {
+    color: #d97706 !important;
+    -webkit-text-fill-color: #d97706 !important;
+}
+
+body.light-theme .modern-procurement-main .text-yellow-300 {
+    color: #b45309 !important;
+    -webkit-text-fill-color: #b45309 !important;
+}
+
+body.light-theme .modern-procurement-main .text-purple-400 {
+    color: #7c3aed !important;
+    -webkit-text-fill-color: #7c3aed !important;
+}
+
+/* ── Background overrides ─────────────────────────────────── */
+body.light-theme .modern-procurement-main .bg-white\/5,
+body.light-theme .modern-procurement-main .bg-white\/8,
+body.light-theme .modern-procurement-main .bg-white\/10 {
+    background-color: #f8fafc !important;
+    background: #f8fafc !important;
+}
+
+body.light-theme .modern-procurement-main .bg-white\/15,
+body.light-theme .modern-procurement-main .bg-white\/20 {
+    background-color: #f1f5f9 !important;
+    background: #f1f5f9 !important;
+}
+
+/* Active/selected state */
+body.light-theme .modern-procurement-main .bg-white {
+    background-color: #2563eb !important;
+    background: #2563eb !important;
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+}
+
+/* Status badge backgrounds */
+body.light-theme .modern-procurement-main .bg-green-500\/20 {
+    background-color: #dcfce7 !important;
+}
+
+body.light-theme .modern-procurement-main .bg-blue-500\/20 {
+    background-color: #dbeafe !important;
+}
+
+body.light-theme .modern-procurement-main .bg-red-500\/20 {
+    background-color: #fee2e2 !important;
+}
+
+body.light-theme .modern-procurement-main .bg-red-500\/30 {
+    background-color: #fecaca !important;
+}
+
+body.light-theme .modern-procurement-main .bg-gray-500\/20 {
+    background-color: #f3f4f6 !important;
+}
+
+body.light-theme .modern-procurement-main .bg-yellow-500\/20 {
+    background-color: #fef9c3 !important;
+}
+
+/* Timeline dots */
+body.light-theme .modern-procurement-main .bg-green-500\/40 {
+    background-color: #86efac !important;
+}
+
+/* ── Border overrides ─────────────────────────────────────── */
+body.light-theme .modern-procurement-main .border-white\/10,
+body.light-theme .modern-procurement-main .border-white\/15 {
+    border-color: #e2e8f0 !important;
+}
+
+body.light-theme .modern-procurement-main .border-white\/20,
+body.light-theme .modern-procurement-main .border-white\/25 {
+    border-color: #cbd5e1 !important;
+}
+
+body.light-theme .modern-procurement-main .border-white\/30 {
+    border-color: #94a3b8 !important;
+}
+
+body.light-theme .modern-procurement-main .border-white {
+    border-color: #2563eb !important;
+}
+
+body.light-theme .modern-procurement-main .border-red-500\/40 {
+    border-color: #fca5a5 !important;
+}
+
+/* ── Progress / track bars ───────────────────────────────── */
+body.light-theme .modern-procurement-main .bg-white\/10.rounded-full,
+body.light-theme .modern-procurement-main .h-2.bg-white\/10 {
+    background-color: #e2e8f0 !important;
+}
+
+/* ── Button text on active filter (bg-white text-black) ──── */
+body.light-theme .modern-procurement-main .text-black {
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+}
+
+/* ── Inputs ─────────────────────────────────────────────── */
+body.light-theme .modern-procurement-main input[class*="bg-white/"],
+body.light-theme .modern-procurement-main select[class*="bg-white/"],
+body.light-theme .modern-procurement-main textarea[class*="bg-white/"] {
+    background: #ffffff !important;
+    border-color: #e2e8f0 !important;
+    color: #1e293b !important;
+    -webkit-text-fill-color: #1e293b !important;
+}
+
+body.light-theme .modern-procurement-main input[class*="text-white"],
+body.light-theme .modern-procurement-main select[class*="text-white"] {
+    color: #1e293b !important;
+    -webkit-text-fill-color: #1e293b !important;
+}
+
+body.light-theme .modern-procurement-main input::placeholder,
+body.light-theme .modern-procurement-main textarea::placeholder {
+    color: #94a3b8 !important;
+    -webkit-text-fill-color: #94a3b8 !important;
+}
+
+/* ── Recharts tooltip with dark inline bg ─────────────────── */
+body.light-theme .modern-procurement-main .recharts-tooltip-wrapper>div {
+    background-color: #ffffff !important;
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 10px !important;
+    color: #1e293b !important;
+}
+
+/* ── Space-y card rows rendered with bg-white/5 ──────────── */
+body.light-theme .modern-procurement-main .space-y-6>div,
+body.light-theme .modern-procurement-main .space-y-4>div,
+body.light-theme .modern-procurement-main .space-y-3>div {
+    border-color: #e2e8f0;
+}
+
+/* ── Hover states ────────────────────────────────────────── */
+body.light-theme .modern-procurement-main [class*="hover:bg-white/10"]:hover,
+body.light-theme .modern-procurement-main [class*="hover:bg-white/20"]:hover {
+    background-color: #eff6ff !important;
+    background: #eff6ff !important;
+}
+
+body.light-theme .modern-procurement-main [class*="hover:text-white"]:hover {
+    color: #2563eb !important;
+    -webkit-text-fill-color: #2563eb !important;
+}
+
+/* ── Order Timeline border-t ─────────────────────────────── */
+body.light-theme .modern-procurement-main [class*="border-t"][class*="border-white/15"],
+body.light-theme .modern-procurement-main .border-t.border-white\/15 {
+    border-top-color: #e2e8f0 !important;
+}
+
+/* ── h-2 progress track inside order rows ────────────────── */
+body.light-theme .modern-procurement-main .h-2 {
+    background-color: #e2e8f0 !important;
+}
+
+/* ── placeholder-gray-500 ────────────────────────────────── */
+body.light-theme .modern-procurement-main .placeholder-gray-500::placeholder {
+    color: #94a3b8 !important;
+    -webkit-text-fill-color: #94a3b8 !important;
+}
+
+/* ── Top-level container reset ───────────────────────────── */
+body.light-theme .modern-procurement-main .space-y-6 {
+    background: transparent !important;
+}
+
+/* ── Custom scrollbar inside order tracking ──────────────── */
+body.light-theme .modern-procurement-main .custom-scrollbar::-webkit-scrollbar {
+    width: 4px;
+}
+
+body.light-theme .modern-procurement-main .custom-scrollbar::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 2px;
+}
+
+/* ── Checkbox & input accents ────────────────────────────── */
+body.light-theme .modern-procurement-main input[type="checkbox"] {
+    accent-color: #2563eb;
+}
+
+/* =============================================================
+   ANIMATE FADE-IN (light mode compatible)
+   ============================================================= */
+@keyframes lightFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(4px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+body.light-theme .modern-procurement-main .animate-fadeIn {
+    animation: lightFadeIn 0.2s ease forwards !important;
+}

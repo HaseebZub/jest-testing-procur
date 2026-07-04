@@ -1,0 +1,11 @@
+{
+  "testId": "TC-M07",
+  "route": "POST /api/analytics/unified/csv",
+  "method": "POST",
+  "statusCode": 401,
+  "responseBody": {
+    "error": "Authentication failed",
+    "code": "AUTH_FAILED"
+  },
+  "timestamp": 1781456600036
+}

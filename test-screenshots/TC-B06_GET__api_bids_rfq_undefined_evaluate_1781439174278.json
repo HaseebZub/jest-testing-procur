@@ -1,0 +1,11 @@
+{
+  "testId": "TC-B06",
+  "route": "GET /api/bids/rfq/undefined/evaluate",
+  "method": "GET",
+  "statusCode": 401,
+  "responseBody": {
+    "error": "No authentication token provided",
+    "code": "NO_TOKEN"
+  },
+  "timestamp": 1781439174278
+}

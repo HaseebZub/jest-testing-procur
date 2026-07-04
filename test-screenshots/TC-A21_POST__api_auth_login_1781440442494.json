@@ -1,0 +1,10 @@
+{
+  "testId": "TC-A21",
+  "route": "POST /api/auth/login",
+  "method": "POST",
+  "statusCode": 500,
+  "responseBody": {
+    "error": "password authentication failed for user \"abdul\""
+  },
+  "timestamp": 1781440442494
+}

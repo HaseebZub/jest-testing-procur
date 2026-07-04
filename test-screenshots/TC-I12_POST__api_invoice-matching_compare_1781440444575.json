@@ -1,0 +1,11 @@
+{
+  "testId": "TC-I12",
+  "route": "POST /api/invoice-matching/compare",
+  "method": "POST",
+  "statusCode": 401,
+  "responseBody": {
+    "error": "Authentication failed",
+    "code": "AUTH_FAILED"
+  },
+  "timestamp": 1781440444575
+}

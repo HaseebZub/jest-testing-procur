@@ -1,0 +1,10 @@
+{
+  "testId": "EC-01",
+  "route": "POST /api/auth/login (rapid)",
+  "method": "POST",
+  "statusCode": 404,
+  "responseBody": {
+    "error": "This email does not exist"
+  },
+  "timestamp": 1781439118594
+}

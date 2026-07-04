@@ -1,0 +1,11 @@
+{
+  "testId": "TC-B18",
+  "route": "POST /api/bids/submit (concurrent)",
+  "method": "POST",
+  "statusCode": 401,
+  "responseBody": {
+    "error": "No authentication token provided",
+    "code": "NO_TOKEN"
+  },
+  "timestamp": 1781439116133
+}

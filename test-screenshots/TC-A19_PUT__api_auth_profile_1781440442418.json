@@ -1,0 +1,11 @@
+{
+  "testId": "TC-A19",
+  "route": "PUT /api/auth/profile",
+  "method": "PUT",
+  "statusCode": 401,
+  "responseBody": {
+    "error": "Authentication failed",
+    "code": "AUTH_FAILED"
+  },
+  "timestamp": 1781440442418
+}

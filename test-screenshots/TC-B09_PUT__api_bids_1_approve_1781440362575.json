@@ -1,0 +1,11 @@
+{
+  "testId": "TC-B09",
+  "route": "PUT /api/bids/1/approve",
+  "method": "PUT",
+  "statusCode": 401,
+  "responseBody": {
+    "error": "Authentication failed",
+    "code": "AUTH_FAILED"
+  },
+  "timestamp": 1781440362575
+}

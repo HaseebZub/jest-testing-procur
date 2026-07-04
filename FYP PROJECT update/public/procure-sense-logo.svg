@@ -1,0 +1,53 @@
+<svg viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
+  <!-- Shopping Cart with Gear Icon -->
+  <g transform="translate(300, 150)">
+    <!-- Circular Arrow Background -->
+    <circle cx="100" cy="100" r="85" fill="none" stroke="#003366" stroke-width="8"/>
+    <path d="M 30 100 Q 20 50, 70 30" fill="none" stroke="#003366" stroke-width="8" stroke-linecap="round"/>
+    <polygon points="70,30 85,35 75,50" fill="#003366"/>
+    
+    <path d="M 170 100 Q 180 150, 130 170" fill="none" stroke="#003366" stroke-width="8" stroke-linecap="round"/>
+    <polygon points="130,170 115,165 125,150" fill="#003366"/>
+    
+    <!-- Shopping Cart -->
+    <g transform="translate(50, 50)">
+      <!-- Cart Body -->
+      <path d="M 20 10 L 30 40 Q 30 45 25 45 L 15 45 Q 10 45 10 40 L 8 15 Q 8 10 12 10 Z" fill="#5BA3D0" stroke="#003366" stroke-width="2.5"/>
+      <line x1="12" y1="10" x2="35" y2="10" stroke="#003366" stroke-width="2.5"/>
+      
+      <!-- Wheels -->
+      <circle cx="13" cy="48" r="3.5" fill="#003366"/>
+      <circle cx="27" cy="48" r="3.5" fill="#003366"/>
+      
+      <!-- Gear inside cart -->
+      <g transform="translate(20, 25)">
+        <circle cx="0" cy="0" r="8" fill="none" stroke="#003366" stroke-width="1.5"/>
+        <circle cx="0" cy="-10" r="2" fill="#003366"/>
+        <circle cx="8.66" cy="-5" r="2" fill="#003366"/>
+        <circle cx="8.66" cy="5" r="2" fill="#003366"/>
+        <circle cx="0" cy="10" r="2" fill="#003366"/>
+        <circle cx="-8.66" cy="5" r="2" fill="#003366"/>
+        <circle cx="-8.66" cy="-5" r="2" fill="#003366"/>
+        <circle cx="0" cy="0" r="3" fill="#5BA3D0"/>
+      </g>
+    </g>
+    
+    <!-- Clock/Timer Icon -->
+    <g transform="translate(140, 115)">
+      <circle cx="0" cy="0" r="15" fill="none" stroke="#003366" stroke-width="2.5"/>
+      <line x1="0" y1="-12" x2="0" y2="-6" stroke="#003366" stroke-width="2.5" stroke-linecap="round"/>
+      <line x1="0" y1="0" x2="10" y2="8" stroke="#003366" stroke-width="2.5" stroke-linecap="round"/>
+      <circle cx="0" cy="0" r="2" fill="#003366"/>
+    </g>
+  </g>
+  
+  <!-- Text: PROCURE -->
+  <text x="400" y="400" font-family="Arial, sans-serif" font-size="72" font-weight="bold" fill="#003366" text-anchor="middle" letter-spacing="2">
+    PROCURE
+  </text>
+  
+  <!-- Text: SENSE AI -->
+  <text x="400" y="480" font-family="Arial, sans-serif" font-size="48" font-weight="300" fill="#5BA3D0" text-anchor="middle" letter-spacing="3">
+    SENSE AI
+  </text>
+</svg>

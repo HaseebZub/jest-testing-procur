@@ -1,0 +1,10 @@
+{
+  "testId": "TC-B12",
+  "route": "POST /api/bids/submit",
+  "method": "POST",
+  "statusCode": 400,
+  "responseBody": {
+    "error": "RFQ ID is required"
+  },
+  "timestamp": 1781439732580
+}

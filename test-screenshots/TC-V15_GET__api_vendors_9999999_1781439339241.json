@@ -1,0 +1,11 @@
+{
+  "testId": "TC-V15",
+  "route": "GET /api/vendors/9999999",
+  "method": "GET",
+  "statusCode": 401,
+  "responseBody": {
+    "error": "No authentication token provided",
+    "code": "NO_TOKEN"
+  },
+  "timestamp": 1781439339241
+}

@@ -1,0 +1,11 @@
+{
+  "testId": "TC-N02",
+  "route": "PATCH /api/notifications/read-all",
+  "method": "PATCH",
+  "statusCode": 401,
+  "responseBody": {
+    "error": "Authentication failed",
+    "code": "AUTH_FAILED"
+  },
+  "timestamp": 1781440446294
+}

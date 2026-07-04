@@ -1,0 +1,11 @@
+{
+  "testId": "TC-I13",
+  "route": "GET /api/invoice-matching/comparison/abc",
+  "method": "GET",
+  "statusCode": 401,
+  "responseBody": {
+    "error": "No authentication token provided",
+    "code": "NO_TOKEN"
+  },
+  "timestamp": 1781439270188
+}

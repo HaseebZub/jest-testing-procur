@@ -1,0 +1,11 @@
+{
+  "testId": "EC-14",
+  "route": "POST /api/vendor-invoices/submit empty file",
+  "method": "POST",
+  "statusCode": 401,
+  "responseBody": {
+    "error": "Authentication failed",
+    "code": "AUTH_FAILED"
+  },
+  "timestamp": 1781440441364
+}

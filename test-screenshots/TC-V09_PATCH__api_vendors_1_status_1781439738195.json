@@ -1,0 +1,11 @@
+{
+  "testId": "TC-V09",
+  "route": "PATCH /api/vendors/1/status",
+  "method": "PATCH",
+  "statusCode": 401,
+  "responseBody": {
+    "error": "No authentication token provided",
+    "code": "NO_TOKEN"
+  },
+  "timestamp": 1781439738195
+}

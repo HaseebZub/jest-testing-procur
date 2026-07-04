@@ -1,0 +1,11 @@
+{
+  "testId": "TC-R13",
+  "route": "DELETE /api/rfqs/1",
+  "method": "DELETE",
+  "statusCode": 401,
+  "responseBody": {
+    "error": "Authentication failed",
+    "code": "AUTH_FAILED"
+  },
+  "timestamp": 1781440445148
+}

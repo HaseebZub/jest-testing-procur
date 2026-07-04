@@ -1,0 +1,11 @@
+{
+  "testId": "EC-15",
+  "route": "GET /api/users/999999 soft-deleted access",
+  "method": "GET",
+  "statusCode": 401,
+  "responseBody": {
+    "error": "Invalid token format",
+    "code": "INVALID_TOKEN_FORMAT"
+  },
+  "timestamp": 1781439119396
+}

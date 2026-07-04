@@ -1,0 +1,11 @@
+{
+  "testId": "TC-C10",
+  "route": "GET /api/contracts/1/pdf",
+  "method": "GET",
+  "statusCode": 401,
+  "responseBody": {
+    "error": "Authentication failed",
+    "code": "AUTH_FAILED"
+  },
+  "timestamp": 1781456600682
+}

@@ -1,0 +1,11 @@
+{
+  "testId": "TC-M10",
+  "route": "GET /api/reports/schedules",
+  "method": "GET",
+  "statusCode": 401,
+  "responseBody": {
+    "error": "No authentication token provided",
+    "code": "NO_TOKEN"
+  },
+  "timestamp": 1781439273602
+}

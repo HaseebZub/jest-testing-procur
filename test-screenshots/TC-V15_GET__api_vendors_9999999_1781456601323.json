@@ -1,0 +1,11 @@
+{
+  "testId": "TC-V15",
+  "route": "GET /api/vendors/9999999",
+  "method": "GET",
+  "statusCode": 401,
+  "responseBody": {
+    "error": "Authentication failed",
+    "code": "AUTH_FAILED"
+  },
+  "timestamp": 1781456601323
+}

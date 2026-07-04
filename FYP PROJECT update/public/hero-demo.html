@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProcurSense AI - Futuristic Hero Demo</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background: #000;
+            overflow-x: hidden;
+        }
+
+        /* Futuristic Hero Section Styles */
+        .futuristic-hero {
+            position: relative;
+            width: 100%;
+            min-height: 100vh;
+            background-color: #000;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* Animated Grid Background */
+        .grid-background {
+            position: absolute;
+            inset: 0;
+            background-image:
+                linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+            background-size: 50px 50px;
+            animation: gridMove 20s linear infinite;
+            opacity: 0.4;
+        }
+
+        @keyframes gridMove {
+            0% {
+                transform: translate(0, 0);
+            }
+
+            100% {
+                transform: translate(50px, 50px);
+            }
+        }
+
+        /* Hologram Mesh Effect */
+        .hologram-mesh {
+            position: absolute;
+            inset: 0;
+            background:
+                radial-gradient(circle at 20% 50%, rgba(255, 255, 255, 0.05) 0%, transparent 50%),
+                radial-gradient(circle at 80% 50%, rgba(255, 255, 255, 0.05) 0%, transparent 50%);
+            animation: hologramPulse 8s ease-in-out infinite;
+        }
+
+        @keyframes hologramPulse {
+
+            0%,
+            100% {
+                opacity: 0.3;
+            }
+
+            50% {
+                opacity: 0.6;
+            }
+        }
+
+        /* Binary Text Background */
+        .binary-text {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-around;
+            padding: 2rem;
+            font-family: 'Courier New', monospace;
+            font-size: 0.65rem;
+            color: rgba(255, 255, 255, 0.03);
+            overflow: hidden;
+            pointer-events: none;
+        }
+
+        .binary-text span {
+            display: block;
+            white-space: nowrap;
+            animation: binaryScroll 30s linear infinite;
+        }
+
+        .binary-text span:nth-child(2) {
+            animation-delay: -10s;
+            animation-duration: 25s;
+        }
+
+        .binary-text span:nth-child(3) {
+            animation-delay: -20s;
+            animation-duration: 35s;
+        }
+
+        @keyframes binaryScroll {
+            0% {
+                transform: translateX(100%);
+            }
+
+            100% {
+                transform: translateX(-100%);
+            }
+        }
+
+        /* Floating Particles */
+        .particles-container {
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+        }
+
+        .particle {
+            position: absolute;
+            width: 2px;
+            height: 2px;
+            background: #fff;
+            border-radius: 50%;
+            box-shadow:
+                0 0 4px #fff,
+                0 0 8px #fff,
+                0 0 12px rgba(255, 255, 255, 0.5);
+            opacity: 0.4;
+        }
+
+        /* 3D Rotating Cube */
+        .cube-container {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            perspective: 1000px;
+            pointer-events: none;
+            opacity: 0.15;
+        }
+
+        .cube {
+            position: relative;
+            width: 300px;
+            height: 300px;
+            transform-style: preserve-3d;
+            animation: rotateCube 20s linear infinite;
+        }
+
+        @keyframes rotateCube {
+            0% {
+                transform: rotateY(0deg) rotateX(0deg);
+            }
+
+            100% {
+                transform: rotateY(360deg) rotateX(360deg);
+            }
+        }
+
+        .cube-face {
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            background: rgba(255, 255, 255, 0.01);
+            backdrop-filter: blur(2px);
+        }
+
+        .cube-face.front {
+            transform: translateZ(150px);
+        }
+
+        .cube-face.back {
+            transform: translateZ(-150px) rotateY(180deg);
+        }
+
+        .cube-face.right {
+            transform: rotateY(90deg) translateZ(150px);
+        }
+
+        .cube-face.left {
+            transform: rotateY(-90deg) translateZ(150px);
+        }
+
+        .cube-face.top {
+            transform: rotateX(90deg) translateZ(150px);
+        }
+
+        .cube-face.bottom {
+            transform: rotateX(-90deg) translateZ(150px);
+        }
+
+        /* Hero Content */
+        .hero-content {
+            position: relative;
+            z-index: 10;
+            text-align: center;
+            padding: 2rem;
+            width: 100%;
+            max-width: 1200px;
+        }
+
+        .text-container {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            align-items: center;
+        }
+
+        /* Text Lines Styling */
+        .hero-line {
+            color: #fff;
+            margin: 0;
+            letter-spacing: 0.02em;
+            font-weight: 300;
+            opacity: 0;
+            animation: fadeSlideUp 1.5s ease-out forwards;
+        }
+
+        @keyframes fadeSlideUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px) scale(0.95);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+
+        .line-1 {
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            font-weight: 200;
+            text-shadow:
+                0 0 10px rgba(255, 255, 255, 0.5),
+                0 0 20px rgba(255, 255, 255, 0.3);
+            animation-delay: 0.5s;
+        }
+
+        .line-2 {
+            font-size: clamp(1.5rem, 4vw, 2.5rem);
+            font-weight: 300;
+            text-shadow:
+                0 0 8px rgba(255, 255, 255, 0.4),
+                0 0 16px rgba(255, 255, 255, 0.2);
+            font-style: italic;
+            opacity: 0.9;
+            animation-delay: 1.3s;
+        }
+
+        .line-3 {
+            font-size: clamp(1.2rem, 3vw, 2rem);
+            font-weight: 400;
+            text-shadow:
+                0 0 6px rgba(255, 255, 255, 0.3),
+                0 0 12px rgba(255, 255, 255, 0.15);
+            animation-delay: 2.1s;
+        }
+
+        .line-4 {
+            font-size: clamp(1.2rem, 3vw, 2rem);
+            font-weight: 400;
+            text-shadow:
+                0 0 6px rgba(255, 255, 255, 0.3),
+                0 0 12px rgba(255, 255, 255, 0.15);
+            animation-delay: 2.9s;
+        }
+
+        .line-5 {
+            font-size: clamp(1.2rem, 3vw, 2rem);
+            font-weight: 400;
+            text-shadow:
+                0 0 6px rgba(255, 255, 255, 0.3),
+                0 0 12px rgba(255, 255, 255, 0.15);
+            animation-delay: 3.7s;
+        }
+
+        .line-6 {
+            font-size: clamp(1rem, 2.5vw, 1.5rem);
+            font-weight: 200;
+            text-transform: uppercase;
+            letter-spacing: 0.3em;
+            margin-top: 2rem;
+            opacity: 0.7;
+            animation-delay: 4.5s;
+        }
+
+        /* Main Title */
+        .title-wrapper {
+            position: relative;
+            margin-top: 1rem;
+            display: inline-block;
+        }
+
+        .title-glow {
+            position: absolute;
+            inset: -20px;
+            background: radial-gradient(circle,
+                    rgba(255, 255, 255, 0.2) 0%,
+                    transparent 70%);
+            filter: blur(40px);
+            opacity: 0;
+            animation: glowPulse 1.5s ease-in-out 5.3s infinite;
+        }
+
+        @keyframes glowPulse {
+
+            0%,
+            100% {
+                opacity: 0;
+            }
+
+            50% {
+                opacity: 1;
+                transform: scale(1.2);
+            }
+        }
+
+        .hero-title {
+            font-size: clamp(3rem, 8vw, 7rem);
+            font-weight: 700;
+            color: #fff;
+            margin: 0;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            text-shadow:
+                0 0 20px rgba(255, 255, 255, 0.8),
+                0 0 40px rgba(255, 255, 255, 0.6),
+                0 0 60px rgba(255, 255, 255, 0.4),
+                0 0 80px rgba(255, 255, 255, 0.2);
+            animation: titleFadeScale 2s ease-out 5.3s forwards, titleGlowPulse 3s ease-in-out 7s infinite;
+            background: linear-gradient(to bottom,
+                    #fff 0%,
+                    #e0e0e0 50%,
+                    #fff 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            opacity: 0;
+        }
+
+        @keyframes titleFadeScale {
+            from {
+                opacity: 0;
+                transform: scale(0.8);
+            }
+
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        @keyframes titleGlowPulse {
+
+            0%,
+            100% {
+                filter: brightness(1);
+            }
+
+            50% {
+                filter: brightness(1.3);
+            }
+        }
+
+        /* Scan Lines Effect */
+        .scan-lines {
+            position: absolute;
+            inset: 0;
+            background: repeating-linear-gradient(0deg,
+                    rgba(255, 255, 255, 0.03) 0px,
+                    rgba(255, 255, 255, 0) 1px,
+                    rgba(255, 255, 255, 0) 2px);
+            pointer-events: none;
+            animation: scanMove 8s linear infinite;
+        }
+
+        @keyframes scanMove {
+            0% {
+                transform: translateY(0);
+            }
+
+            100% {
+                transform: translateY(20px);
+            }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .cube {
+                width: 200px;
+                height: 200px;
+            }
+
+            .cube-face {
+                width: 200px;
+                height: 200px;
+            }
+
+            .cube-face.front,
+            .cube-face.back {
+                transform: translateZ(100px);
+            }
+
+            .cube-face.right {
+                transform: rotateY(90deg) translateZ(100px);
+            }
+
+            .cube-face.left {
+                transform: rotateY(-90deg) translateZ(100px);
+            }
+
+            .cube-face.top {
+                transform: rotateX(90deg) translateZ(100px);
+            }
+
+            .cube-face.bottom {
+                transform: rotateX(-90deg) translateZ(100px);
+            }
+
+            .line-6 {
+                letter-spacing: 0.2em;
+                margin-top: 1rem;
+            }
+
+            .title-wrapper {
+                margin-top: 0.5rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="futuristic-hero">
+        <!-- Animated Grid Background -->
+        <div class="grid-background"></div>
+
+        <!-- Hologram Mesh -->
+        <div class="hologram-mesh"></div>
+
+        <!-- Binary/Micro Text Background -->
+        <div class="binary-text">
+            <span>01001000 01100101 01101100 01101100 01101111 00100000 01010000 01110010 01101111 01100011 01110101
+                01110010 01100101 01101101 01100101 01101110 01110100</span>
+            <span>01000001 01001001 00100000 01010000 01110010 01101111 01100011 01110101 01110010 01100101 01101101
+                01100101 01101110 01110100 00100000 01010011 01111001</span>
+            <span>01101111 01100011 01110101 01110010 01010011 01100101 01101110 01110011 01100101 00100000 01000001
+                01001001 00100000 01000110 01110101 01110100 01110101</span>
+        </div>
+
+        <!-- Floating Particles -->
+        <div class="particles-container" id="particles"></div>
+
+        <!-- 3D Rotating Cube -->
+        <div class="cube-container">
+            <div class="cube">
+                <div class="cube-face front"></div>
+                <div class="cube-face back"></div>
+                <div class="cube-face right"></div>
+                <div class="cube-face left"></div>
+                <div class="cube-face top"></div>
+                <div class="cube-face bottom"></div>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="hero-content">
+            <div class="text-container">
+                <h2 class="hero-line line-1">
+                    Hello!
+                </h2>
+
+                <h2 class="hero-line line-2">
+                    Welcome to the Future of Procurement…
+                </h2>
+
+                <h3 class="hero-line line-3">
+                    Smarter Decisions
+                </h3>
+
+                <h3 class="hero-line line-4">
+                    Automated Workflows
+                </h3>
+
+                <h3 class="hero-line line-5">
+                    AI That Understands Your Needs.
+                </h3>
+
+                <h4 class="hero-line line-6">
+                    Introducing
+                </h4>
+
+                <div class="title-wrapper">
+                    <div class="title-glow"></div>
+                    <h1 class="hero-title">
+                        ProcurSense AI
+                    </h1>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scan Lines Effect -->
+        <div class="scan-lines"></div>
+    </div>
+
+    <script>
+        // Generate floating particles
+        const particlesContainer = document.getElementById('particles');
+        const particleCount = 50;
+
+        for (let i = 0; i < particleCount; i++) {
+            const particle = document.createElement('div');
+            particle.className = 'particle';
+            particle.style.left = Math.random() * 100 + '%';
+            particle.style.top = Math.random() * 100 + '%';
+
+            // Random animation
+            const duration = 3 + Math.random() * 3;
+            const delay = Math.random() * 2;
+
+            particle.style.animation = `particleFloat ${duration}s ease-in-out ${delay}s infinite`;
+
+            particlesContainer.appendChild(particle);
+        }
+
+        // Add particle float animation dynamically
+        const style = document.createElement('style');
+        style.textContent = `
+      @keyframes particleFloat {
+        0%, 100% {
+          transform: translate(0, 0);
+          opacity: 0.4;
+        }
+        25% {
+          transform: translate(${Math.random() * 40 - 20}px, ${Math.random() * -80 - 20}px);
+          opacity: 0.8;
+        }
+        50% {
+          transform: translate(${Math.random() * -40 - 20}px, ${Math.random() * 80 - 20}px);
+          opacity: 0.2;
+        }
+        75% {
+          transform: translate(${Math.random() * 40 - 20}px, ${Math.random() * -80 - 20}px);
+          opacity: 0.6;
+        }
+      }
+    `;
+        document.head.appendChild(style);
+    </script>
+</body>
+
+</html>
